@@ -67,7 +67,7 @@ GAMES = {
         "regex": r"Boludle\D+#(?P<puzzle>[\d.,]+)\s+(?P<score>[1-6X])/6",
     },
     "Metazooa": {
-        "nombre": "Boludle",
+        "nombre": "Metazooa",
         "regex": r"Animal\D+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d,.]+)\D+\d+https://metazooa.com\D+",
     },
 }
@@ -197,7 +197,7 @@ def handle_result(con, sender, name, text, mentions):
         if len(re.findall(RESULT_EMOJI, text)) >= 4:
             return (
                 "⚠️ Parece un resultado pero no conozco ese juego. "
-                f"Con !listdles ves los que conozco. Pingea a {ADMIN} si queres que agreguemos uno."
+                f"Con !juegos ves los que conozco. Pingea a {ADMIN} si queres que agreguemos uno."
             )
         return None
     game, puzzle, score = parsed
@@ -281,8 +281,14 @@ def streaks(days):
             break
     return cur, best
 
+def cmd_ayuda(con):
+    return  ("Con !ayuda, te sale este mismo mensaje.\n"
+            "Con !juegos te puedo pasar una lista de los jeugos que conozco\n"
+            "Con !resumen, te paso el resumen de todos los jugadores de hoy\n"
+            "Con !detalle <nombre>, te paso el detalle de algun jugador. Podes omitir el nombre para preguntar el tuyo.\n"
+    )
 
-def cmd_listdles(con):
+def cmd_juegos(con):
     return "🎮 Juegos que conozco:\n" + "\n".join(f"• {g['nombre']}" for g in GAMES.values())
 
 
@@ -406,10 +412,12 @@ def handle(sender, name, text, mentions=()):
         m = re.match(r"^[!/](\w+)\s*(.*)$", text.strip(), re.S)
         if m:
             cmd, arg = m.group(1).lower(), m.group(2).strip()
+            if cmd == "ayuda":
+                return cmd_ayuda(con)
             if cmd == "resumen":
                 return cmd_resumen(con)
-            if cmd == "listdles":
-                return cmd_listdles(con)
+            if cmd == "juegos":
+                return cmd_juegos(con)
             if cmd == "detalle":
                 return cmd_detalle(con, sender, arg)
             if cmd == "nombre":
