@@ -49,6 +49,27 @@ GAMES = {
         "nombre": "Pedantango",
         "regex": r"Pedantango\s+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)\D+",
     },
+    "4x3": {
+        "nombre": "4x3",
+        "regex": r"(?P<puzzle>D+[\d.,]+,\d\d\d\d)\D+(?P<score>[\d.,]+)\D+https://4x3.fun\D+",
+    },
+    "Size-it-up": {
+        "nombre": "Size it Up",
+        "regex": r"Size\sIt\sUp\s+#(?P<puzzle>[\d.,]+)\s+(?P<score>[\d-,])/500\D+",
+        "mayor_es_mejor": True,
+    },
+    "Poople": {
+        "nombre": "Poople",
+        "regex": r"Poople\s+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,])/\D+",
+    },
+    "Boludle": {
+        "nombre": "Boludle",
+        "regex": r"Boludle\D+#(?P<puzzle>[\d.,]+)\s+(?P<score>[1-6X])/6",
+    },
+    "Metazooa": {
+        "nombre": "Boludle",
+        "regex": r"Animal\D+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d,.]+)\D+\d+https://metazooa.com\D+",
+    },
 }
 
 
