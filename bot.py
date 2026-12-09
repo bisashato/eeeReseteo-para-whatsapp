@@ -39,7 +39,6 @@ GAMES = {
     "krillion": {
         "nombre": "Krillion",
         "regex": r"Krillion\s+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)",
-        "mayor_es_mejor": True,
     },
     "perceptle": {
         "nombre": "Perceptle",
@@ -53,8 +52,9 @@ GAMES = {
     "4x3": {
         "nombre": "4x3",
         "regex": r"(?P<puzzle>[A-Za-z]+\s+\d{1,2},\s*\d{4})\s+(?P<score>\d+)\s*points?\b",
+        "mayor_es_mejor": True,
     },
-    "Size it up": {
+    "Size-it-up": {
         "nombre": "Size it Up",
         "regex": r"Size\sIt\sUp\s+#(?P<puzzle>[\d.,]+)\s+(?P<score>[\d.,]+)/500\D+",
         "mayor_es_mejor": True,
@@ -67,14 +67,16 @@ GAMES = {
         "nombre": "Boludle",
         "regex": r"Boludle\D+#(?P<puzzle>[\d.,]+)\s+(?P<score>[1-6X])/6",
     },
-    "Metazooa": {
-        "nombre": "Metazooa",
-        "regex": r"Animal\s+#(?P<puzzle>[\d.,]+).*?\bin\s+(?P<score>[\d.,]+)\s+guesses",
-    },
     "cluesbysam": {
         "nombre": "Clues by Sam",
         "regex": r"#CluesBySam,\s*(?P<puzzle>[A-Za-z]+\s+\d{1,2}\w*\s+\d{4}\s*\(\w+\))\D+?(?P<score>(?:\d+:)?\d{1,2}:\d{2})",
-        "tiempo": True,
+        "tiempo": True,  # el puntaje se guarda en segundos y se muestra como mm:ss
+    },
+    "Metazooa": {
+        "nombre": "Metazooa",
+        # "Animal #1227 ... I was stumped by today's game!"  -> no lo resolvió (X)
+        # Para ganados se asume "... in N guesses" (a confirmar con un mensaje real).
+        "regex": r"Animal\D*#(?P<puzzle>[\d.,]+).*?\b(?:was|in)\s+(?P<score>stumped|\d+)\b",
     },
 }
 
@@ -114,8 +116,14 @@ def medal_map(scores, lower_better=True):
     return {s: MEDALS[i] for i, s in enumerate(ok[:3])}
 
 
-def show(score):
-    return "X" if score >= FAIL else str(score)
+def show(score, game=None):
+    if score >= FAIL:
+        return "X"
+    if game and GAMES.get(game, {}).get("tiempo"):
+        h, rest = divmod(int(score), 3600)
+        m, sec = divmod(rest, 60)
+        return f"{h}:{m:02d}:{sec:02d}" if h else f"{m:02d}:{sec:02d}"
+    return str(score)
 
 
 def number_of(jid):
@@ -156,8 +164,11 @@ def parse_score(raw):
     "1,234" o "1.234" -> 1234 (separador de miles: grupos de 3 dígitos)
     """
     raw = raw.strip(".,")  # un punto o coma de fin de oración
-    if raw.upper() == "X":
+    if raw.upper() in ("X", "STUMPED"):
         return FAIL
+    t = re.fullmatch(r"(?:(\d+):)?(\d{1,2}):(\d{2})", raw)
+    if t:  # tiempo -> segundos
+        return int(t.group(1) or 0) * 3600 + int(t.group(2)) * 60 + int(t.group(3))
     if re.fullmatch(r"\d+", raw):
         return int(raw)
     if re.fullmatch(r"\d{1,3}([.,]\d{3})+", raw):
@@ -262,7 +273,7 @@ def handle_result(con, sender, name, text, mentions):
             (game, puzzle, score),
         ).fetchall()
         if len(same) >= 2:
-            msgs.append(f"🎯 ¡MATCH en {gname}! " f"{' y '.join(r['name'] for r in same)} sacaron {score}.")
+            msgs.append(f"🎯 ¡MATCH en {gname}! " f"{' y '.join(r['name'] for r in same)} sacaron {show(score, game)}.")
     return "\n".join(msgs) or None
 
 
@@ -314,7 +325,7 @@ def cmd_resumen(con):
         for r in g:
             medal = medals.get(r["score"], "▫️")
             ft = f" (ft {r['ft_with']})" if r["is_ft"] else ""
-            out.append(f"{medal} {r['name']}: {show(r['score'])}{ft}")
+            out.append(f"{medal} {r['name']}: {show(r['score'], game)}{ft}")
     return "\n".join(out)
 
 
@@ -390,7 +401,7 @@ def cmd_detalle(con, sender, arg):
         "🏆 Records: \n -"
         + (
             "\n -".join(
-                f"{GAMES[r['game']]['nombre']} {mejor(r)}"
+                f"{GAMES[r['game']]['nombre']} {show(mejor(r), r['game'])}"
                 for r in por_juego
                 if r["game"] in GAMES and mejor(r) is not None
             )
