@@ -53,7 +53,7 @@ GAMES = {
         "nombre": "4x3",
         "regex": r"(?P<puzzle>[A-Za-z]+\s+\d{1,2},\s*\d{4})\s+(?P<score>\d+)\s*points?\b",
     },
-    "Size-it-up": {
+    "Size it up": {
         "nombre": "Size it Up",
         "regex": r"Size\sIt\sUp\s+#(?P<puzzle>[\d.,]+)\s+(?P<score>[\d.,]+)/500\D+",
         "mayor_es_mejor": True,
@@ -70,13 +70,17 @@ GAMES = {
         "nombre": "Metazooa",
         "regex": r"Animal\D+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d,.]+)\D+\d+https://metazooa.com\D+",
     },
-    "cluesbysam": {
+    "Mini Criptico": {
+    "nombre": "Mini Criptico",
+    "regex": r"Mini Críptico\D+#(?P<puzzle>[\d.,]+)[\s\S]*?(?P<score>\d+)\s+ayudas[\s\S]*?https://minicriptico\.com",
+    },
+   "cluesbysam": {
         "nombre": "Clues by Sam",
         "regex": r"#CluesBySam,\s*(?P<puzzle>[A-Za-z]+\s+\d{1,2}\w*\s+\d{4}\s*\(\w+\))\D+?(?P<score>(?:\d+:)?\d{1,2}:\d{2})",
         "tiempo": True,
     },
+   
 }
-
 
 def db():
     con = sqlite3.connect(DB_PATH)
@@ -202,7 +206,7 @@ def handle_result(con, sender, name, text, mentions):
         if len(re.findall(RESULT_EMOJI, text)) >= 4:
             return (
                 "⚠️ Parece un resultado pero no conozco ese juego. "
-                f"Con !listdles ves los que conozco. Pingea a {ADMIN} si queres que agreguemos uno."
+                f"Con !juegos ves los que conozco. Pingea a {ADMIN} si queres que agreguemos uno."
             )
         return None
     game, puzzle, score = parsed
@@ -286,8 +290,14 @@ def streaks(days):
             break
     return cur, best
 
+def cmd_ayuda(con):
+    return  ("Con !ayuda, te sale este mismo mensaje.\n"
+            "Con !juegos te puedo pasar una lista de los jeugos que conozco\n"
+            "Con !resumen, te paso el resumen de todos los jugadores de hoy\n"
+            "Con !detalle <nombre>, te paso el detalle de algun jugador. Podes omitir el nombre para preguntar el tuyo.\n"
+    )
 
-def cmd_listdles(con):
+def cmd_juegos(con):
     return "🎮 Juegos que conozco:\n" + "\n".join(f"• {g['nombre']}" for g in GAMES.values())
 
 
@@ -411,10 +421,12 @@ def handle(sender, name, text, mentions=()):
         m = re.match(r"^[!/](\w+)\s*(.*)$", text.strip(), re.S)
         if m:
             cmd, arg = m.group(1).lower(), m.group(2).strip()
+            if cmd == "ayuda":
+                return cmd_ayuda(con)
             if cmd == "resumen":
                 return cmd_resumen(con)
-            if cmd == "listdles":
-                return cmd_listdles(con)
+            if cmd == "juegos":
+                return cmd_juegos(con)
             if cmd == "detalle":
                 return cmd_detalle(con, sender, arg)
             if cmd == "nombre":
