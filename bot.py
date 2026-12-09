@@ -69,7 +69,7 @@ GAMES = {
     },
     "Metazooa": {
         "nombre": "Metazooa",
-        "regex": r"Animal\D+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d,.]+)\D+\d+https://metazooa.com\D+",
+        "regex": r"Animal\s+#(?P<puzzle>[\d.,]+).*?\bin\s+(?P<score>[\d.,]+)\s+guesses",
     },
     "cluesbysam": {
         "nombre": "Clues by Sam",
