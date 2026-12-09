@@ -38,7 +38,7 @@ def wordle(puzzle, score):
 
 
 def pedantle(puzzle, guesses):
-    return f"Pedantle #{puzzle} lo resolví en {guesses} guesses"
+    return f"i found #Pedantle #{puzzle} lo resolví en {guesses} guesses"
 
 
 def pedantango(puzzle, guesses):

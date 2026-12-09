@@ -34,7 +34,7 @@ GAMES = {
     },
     "pedantle": {
         "nombre": "Pedantle",
-        "regex": r"I found #pedantle\D+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)\D+",
+        "regex": r"pedantle\D+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)\D+",
     },
     "krillion": {
         "nombre": "Krillion",
