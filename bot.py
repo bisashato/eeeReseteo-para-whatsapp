@@ -80,7 +80,6 @@ GAMES = {
     "nombre": "Mini Criptico",
     "regex": r"Mini Críptico\D+#(?P<puzzle>[\d.,]+)[\s\S]*?(?P<score>\d+)\s+ayudas[\s\S]*?https://minicriptico\.com",
     },
-,
 }
 
 def db():
