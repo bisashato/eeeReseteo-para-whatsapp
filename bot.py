@@ -38,7 +38,7 @@ GAMES = {
     },
     "krillion": {
         "nombre": "Krillion",
-        "regex": r"Krillion\s+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,])",
+        "regex": r"Krillion\s+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)",
     },
     "perceptle": {
         "nombre": "Perceptle",
@@ -51,24 +51,29 @@ GAMES = {
     },
     "4x3": {
         "nombre": "4x3",
-        "regex": r"(?P<puzzle>D+[\d.,]+,\d\d\d\d)\D+(?P<score>[\d.,]+)\D+https://4x3.fun\D+",
+        "regex": r"(?P<puzzle>[A-Za-z]+\s+\d{1,2},\s*\d{4})\s+(?P<score>\d+)\s*points?\b",
     },
     "Size-it-up": {
         "nombre": "Size it Up",
-        "regex": r"Size\sIt\sUp\s+#(?P<puzzle>[\d.,]+)\s+(?P<score>[\d-,])/500\D+",
+        "regex": r"Size\sIt\sUp\s+#(?P<puzzle>[\d.,]+)\s+(?P<score>[\d.,]+)/500\D+",
         "mayor_es_mejor": True,
     },
     "Poople": {
         "nombre": "Poople",
-        "regex": r"Poople\s+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,])/\D+",
+        "regex": r"Poople\s+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)/\D+",
     },
     "Boludle": {
         "nombre": "Boludle",
         "regex": r"Boludle\D+#(?P<puzzle>[\d.,]+)\s+(?P<score>[1-6X])/6",
     },
     "Metazooa": {
-        "nombre": "Boludle",
+        "nombre": "Metazooa",
         "regex": r"Animal\D+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d,.]+)\D+\d+https://metazooa.com\D+",
+    },
+    "cluesbysam": {
+        "nombre": "Clues by Sam",
+        "regex": r"#CluesBySam,\s*(?P<puzzle>[A-Za-z]+\s+\d{1,2}\w*\s+\d{4}\s*\(\w+\))\D+?(?P<score>(?:\d+:)?\d{1,2}:\d{2})",
+        "tiempo": True,
     },
 }
 
