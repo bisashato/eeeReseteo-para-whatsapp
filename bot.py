@@ -39,6 +39,7 @@ GAMES = {
     "krillion": {
         "nombre": "Krillion",
         "regex": r"Krillion\s+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)",
+        "mayor_es_mejor": True,
     },
     "perceptle": {
         "nombre": "Perceptle",
@@ -68,7 +69,6 @@ GAMES = {
     },
     "Metazooa": {
         "nombre": "Metazooa",
-        "nombre": "Metazooa",
         "regex": r"Animal\D+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d,.]+)\D+\d+https://metazooa.com\D+",
     },
     "cluesbysam": {
@@ -76,11 +76,8 @@ GAMES = {
         "regex": r"#CluesBySam,\s*(?P<puzzle>[A-Za-z]+\s+\d{1,2}\w*\s+\d{4}\s*\(\w+\))\D+?(?P<score>(?:\d+:)?\d{1,2}:\d{2})",
         "tiempo": True,
     },
-    "Mini Criptico": {
-    "nombre": "Mini Criptico",
-    "regex": r"Mini Críptico\D+#(?P<puzzle>[\d.,]+)[\s\S]*?(?P<score>\d+)\s+ayudas[\s\S]*?https://minicriptico\.com",
-    },
 }
+
 
 def db():
     con = sqlite3.connect(DB_PATH)
@@ -115,6 +112,9 @@ def medal_map(scores, lower_better=True):
     Los empates comparten medalla y los fallos (>= FAIL) no entran."""
     ok = sorted({s for s in scores if s < FAIL}, reverse=not lower_better)
     return {s: MEDALS[i] for i, s in enumerate(ok[:3])}
+
+
+b
 
 
 def show(score):
@@ -206,7 +206,7 @@ def handle_result(con, sender, name, text, mentions):
         if len(re.findall(RESULT_EMOJI, text)) >= 4:
             return (
                 "⚠️ Parece un resultado pero no conozco ese juego. "
-                f"Con !juegos ves los que conozco. Pingea a {ADMIN} si queres que agreguemos uno."
+                f"Con !listdles ves los que conozco. Pingea a {ADMIN} si queres que agreguemos uno."
             )
         return None
     game, puzzle, score = parsed
@@ -290,14 +290,8 @@ def streaks(days):
             break
     return cur, best
 
-def cmd_ayuda(con):
-    return  ("Con !ayuda, te sale este mismo mensaje.\n"
-            "Con !juegos te puedo pasar una lista de los jeugos que conozco\n"
-            "Con !resumen, te paso el resumen de todos los jugadores de hoy\n"
-            "Con !detalle <nombre>, te paso el detalle de algun jugador. Podes omitir el nombre para preguntar el tuyo.\n"
-    )
 
-def cmd_juegos(con):
+def cmd_listdles(con):
     return "🎮 Juegos que conozco:\n" + "\n".join(f"• {g['nombre']}" for g in GAMES.values())
 
 
@@ -421,12 +415,10 @@ def handle(sender, name, text, mentions=()):
         m = re.match(r"^[!/](\w+)\s*(.*)$", text.strip(), re.S)
         if m:
             cmd, arg = m.group(1).lower(), m.group(2).strip()
-            if cmd == "ayuda":
-                return cmd_ayuda(con)
             if cmd == "resumen":
                 return cmd_resumen(con)
-            if cmd == "juegos":
-                return cmd_juegos(con)
+            if cmd == "listdles":
+                return cmd_listdles(con)
             if cmd == "detalle":
                 return cmd_detalle(con, sender, arg)
             if cmd == "nombre":
