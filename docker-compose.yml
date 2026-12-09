@@ -1,0 +1,17 @@
+# WAHA = API HTTP de WhatsApp (versión Core, gratis). Corre en tu máquina.
+services:
+  waha:
+    image: devlikeapro/waha:TAG_QUE_USAS_HOY
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      WAHA_API_KEY: ${WAHA_API_KEY}
+      WHATSAPP_START_SESSION: default
+      WHATSAPP_HOOK_URL: http://host.docker.internal:8000/webhook
+      WHATSAPP_HOOK_EVENTS: message
+      WHATSAPP_DEFAULT_ENGINE: NOWEB
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./waha-sessions:/app/.sessions
