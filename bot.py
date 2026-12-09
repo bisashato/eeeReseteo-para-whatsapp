@@ -114,9 +114,6 @@ def medal_map(scores, lower_better=True):
     return {s: MEDALS[i] for i, s in enumerate(ok[:3])}
 
 
-b
-
-
 def show(score):
     return "X" if score >= FAIL else str(score)
 
