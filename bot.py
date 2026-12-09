@@ -53,7 +53,7 @@ GAMES = {
         "nombre": "4x3",
         "regex": r"(?P<puzzle>D+[\d.,]+,\d\d\d\d)\D+(?P<score>[\d.,]+)\D+https://4x3.fun\D+",
     },
-    "Size-it-up": {
+    "Size it up": {
         "nombre": "Size it Up",
         "regex": r"Size\sIt\sUp\s+#(?P<puzzle>[\d.,]+)\s+(?P<score>[\d-,])/500\D+",
         "mayor_es_mejor": True,
@@ -70,8 +70,12 @@ GAMES = {
         "nombre": "Metazooa",
         "regex": r"Animal\D+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d,.]+)\D+\d+https://metazooa.com\D+",
     },
+    "Mini Criptico": {
+    "nombre": "Mini Criptico",
+    "regex": r"Mini Críptico\D+#(?P<puzzle>[\d.,]+)[\s\S]*?(?P<score>\d+)\s+ayudas[\s\S]*?https://minicriptico\.com",
+    },
+,
 }
-
 
 def db():
     con = sqlite3.connect(DB_PATH)
