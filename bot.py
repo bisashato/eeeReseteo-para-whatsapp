@@ -469,7 +469,7 @@ try:
     import requests
     from fastapi import FastAPI, Request
 
-        async def daily_summary_loop():
+    async def daily_summary_loop():
         hh, mm = map(int, SUMMARY_TIME.split(":"))
         while True:
             now = datetime.now(TZ)
