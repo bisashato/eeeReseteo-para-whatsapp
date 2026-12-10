@@ -99,13 +99,16 @@ def db():
     return con
 
 
-DAY_CUTOFF_HOUR = 2 # antes de esta hora cuenta como el día anterior
+DAY_CUTOFF_HOUR = 2  # antes de esta hora cuenta como el día anterior
+
 
 def today():
     return (datetime.now(TZ) - timedelta(hours=DAY_CUTOFF_HOUR)).date().isoformat()
 
+
 def yesterday():
     return (date.fromisoformat(today()) - timedelta(days=1)).isoformat()
+
 
 MEDALS = ["🥇", "🥈", "🥉"]
 
@@ -278,7 +281,9 @@ def handle_result(con, sender, name, text, mentions):
             (game, puzzle, score),
         ).fetchall()
         if len(same) >= 2:
-            msgs.append(f"🎯 ¡MATCH en {gname}! " f"{' y '.join(r['name'] for r in same)} sacaron {show(score, game)}.")
+            msgs.append(
+                f"🎯 ¡MATCH en {gname}! " f"{' y '.join(r['name'] for r in same)} sacaron {show(score, game)}."
+            )
     return "\n".join(msgs) or None
 
 
@@ -303,12 +308,15 @@ def streaks(days):
             break
     return cur, best
 
+
 def cmd_ayuda(con):
-    return  ("Con !ayuda, te sale este mismo mensaje.\n"
-            "Con !juegos te puedo pasar una lista de los jeugos que conozco\n"
-            "Con !resumen, te paso el resumen de todos los jugadores de hoy. COn !resumen ayer paso el resumen del dia anterior. \n"
-            "Con !detalle <nombre>, te paso el detalle de algun jugador. Podes omitir el nombre para preguntar el tuyo.\n"
+    return (
+        "Con !ayuda, te sale este mismo mensaje.\n"
+        "Con !juegos te puedo pasar una lista de los jeugos que conozco\n"
+        "Con !resumen, te paso el resumen de todos los jugadores de hoy. COn !resumen ayer paso el resumen del dia anterior. \n"
+        "Con !detalle <nombre>, te paso el detalle de algun jugador. Podes omitir el nombre para preguntar el tuyo.\n"
     )
+
 
 def cmd_listdles(con):
     return "🎮 Juegos que conozco:\n" + "\n".join(f"• {g['nombre']}" for g in GAMES.values())
@@ -436,6 +444,8 @@ def handle(sender, name, text, mentions=()):
         if m:
             cmd, arg = m.group(1).lower(), m.group(2).strip()
             if cmd == "resumen":
+                if arg.lower() == "ayer":
+                    return cmd_resumen(con, yesterday())
                 return cmd_resumen(con)
             if cmd == "listdles":
                 return cmd_listdles(con)
@@ -514,7 +524,7 @@ try:
 
     @app.post("/webhook")
     async def webhook(req: Request):
-           # temporal
+        # temporal
         body = await req.json()
         print("RAW:", body)
         p = body.get("payload") or {}
