@@ -8,8 +8,10 @@ import os
 import re
 import sqlite3
 import traceback
-from datetime import datetime, date
+from datetime import datetime, date, timedelta
 from zoneinfo import ZoneInfo
+import asyncio
+from contextlib import asynccontextmanager
 
 ADMIN = os.getenv("ADMIN_NAME", "el admin")
 TZ = ZoneInfo("America/Argentina/Buenos_Aires")
@@ -20,7 +22,7 @@ WAHA_API_KEY = os.getenv("WAHA_API_KEY", "")
 GROUP_ID = os.getenv("GROUP_ID", "")  # ej: 120363...@g.us ; vacío = cualquier grupo
 
 FAIL = 10**6  # puntaje interno de "no lo resolvió" (X); nunca gana medalla ni entra en rankings
-
+SUMMARY_TIME = os.getenv("SUMMARY_TIME", "23:58")  # HH:MM, hora de Argentina
 # ---------------------------------------------------------------------------
 # JUEGOS: para agregar uno nuevo, sumá una entrada con un regex con grupos
 # nombrados (?P<puzzle>...) y (?P<score>...).
@@ -30,7 +32,7 @@ FAIL = 10**6  # puntaje interno de "no lo resolvió" (X); nunca gana medalla ni 
 GAMES = {
     "wordle": {
         "nombre": "Wordle",
-        "regex": r"wordle\s+(?P<puzzle>[\d.,]+)\s+(?P<score>[1-6X])/6",
+        "regex": r"wordle\D+(?P<puzzle>[\d.,]+)\s+(?P<score>[1-6X])/6",
     },
     "pedantle": {
         "nombre": "Pedantle",
@@ -98,9 +100,13 @@ def db():
     return con
 
 
-def today():
-    return datetime.now(TZ).date().isoformat()
+DAY_CUTOFF_HOUR = 4  # antes de esta hora cuenta como el día anterior
 
+def today():
+    return (datetime.now(TZ) - timedelta(hours=DAY_CUTOFF_HOUR)).date().isoformat()
+
+def yesterday():
+    return (date.fromisoformat(today()) - timedelta(days=1)).isoformat()
 
 MEDALS = ["🥇", "🥈", "🥉"]
 
@@ -298,20 +304,27 @@ def streaks(days):
             break
     return cur, best
 
+def cmd_ayuda(con):
+    return  ("Con !ayuda, te sale este mismo mensaje.\n"
+            "Con !juegos te puedo pasar una lista de los jeugos que conozco\n"
+            "Con !resumen, te paso el resumen de todos los jugadores de hoy\n"
+            "Con !detalle <nombre>, te paso el detalle de algun jugador. Podes omitir el nombre para preguntar el tuyo.\n"
+    )
 
 def cmd_listdles(con):
     return "🎮 Juegos que conozco:\n" + "\n".join(f"• {g['nombre']}" for g in GAMES.values())
 
 
-def cmd_resumen(con):
+def cmd_resumen(con, day=None):
+    day = day or today()
     rows = con.execute(
         "SELECT r.*, p.name FROM results r JOIN players p ON p.id=r.player_id "
         "WHERE r.day=? ORDER BY r.game, p.name",
-        (today(),),
+        (day,),
     ).fetchall()
     if not rows:
-        return "Todavía no hay resultados hoy 🙈"
-    out = [f"📊 Resumen de hoy ({today()})"]
+        return "Todavía no hay resultados hoy 🙈" if day == today() else f"No hay resultados del {day} 🙈"
+    out = [f"📊 Resumen {'de hoy' if day == today() else 'de ayer'} ({day})"]
     for game in GAMES:
         g = [r for r in rows if r["game"] == game]
         if not g:
@@ -431,6 +444,8 @@ def handle(sender, name, text, mentions=()):
                 return cmd_detalle(con, sender, arg)
             if cmd == "nombre":
                 return cmd_nombre(con, sender, name, arg)
+            if cmd == "ayuda":
+                return cmd_ayuda(con)
             return None
         return handle_result(con, sender, name, text, mentions)
     finally:
@@ -454,7 +469,32 @@ try:
     import requests
     from fastapi import FastAPI, Request
 
-    app = FastAPI()
+        async def daily_summary_loop():
+        hh, mm = map(int, SUMMARY_TIME.split(":"))
+        while True:
+            now = datetime.now(TZ)
+            target = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
+            if target <= now:
+                target += timedelta(days=1)
+            await asyncio.sleep((target - now).total_seconds())
+            try:
+                con = db()
+                try:
+                    text = cmd_resumen(con)
+                finally:
+                    con.close()
+                if GROUP_ID and not text.startswith("Todavía no"):
+                    await asyncio.to_thread(send, GROUP_ID, text)
+            except Exception:
+                traceback.print_exc()
+
+    @asynccontextmanager
+    async def lifespan(app):
+        task = asyncio.create_task(daily_summary_loop())
+        yield
+        task.cancel()
+
+    app = FastAPI(lifespan=lifespan)
 
     def send(chat_id, text):
         headers = {"X-Api-Key": WAHA_API_KEY} if WAHA_API_KEY else {}
@@ -475,7 +515,9 @@ try:
 
     @app.post("/webhook")
     async def webhook(req: Request):
+           # temporal
         body = await req.json()
+        print("RAW:", body)
         p = body.get("payload") or {}
         chat = p.get("from", "")
         if p.get("fromMe") or not chat.endswith("@g.us"):
