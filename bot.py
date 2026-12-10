@@ -41,6 +41,7 @@ GAMES = {
     "krillion": {
         "nombre": "Krillion",
         "regex": r"Krillion\s+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)",
+        "mayor_es_mejor": True,
     },
     "perceptle": {
         "nombre": "Perceptle",
@@ -76,8 +77,6 @@ GAMES = {
     },
     "Metazooa": {
         "nombre": "Metazooa",
-        # "Animal #1227 ... I was stumped by today's game!"  -> no lo resolvió (X)
-        # Para ganados se asume "... in N guesses" (a confirmar con un mensaje real).
         "regex": r"Animal\D*#(?P<puzzle>[\d.,]+).*?\b(?:was|in)\s+(?P<score>stumped|\d+)\b",
     },
 }
@@ -100,7 +99,7 @@ def db():
     return con
 
 
-DAY_CUTOFF_HOUR = 4  # antes de esta hora cuenta como el día anterior
+DAY_CUTOFF_HOUR = 2 # antes de esta hora cuenta como el día anterior
 
 def today():
     return (datetime.now(TZ) - timedelta(hours=DAY_CUTOFF_HOUR)).date().isoformat()
@@ -307,7 +306,7 @@ def streaks(days):
 def cmd_ayuda(con):
     return  ("Con !ayuda, te sale este mismo mensaje.\n"
             "Con !juegos te puedo pasar una lista de los jeugos que conozco\n"
-            "Con !resumen, te paso el resumen de todos los jugadores de hoy\n"
+            "Con !resumen, te paso el resumen de todos los jugadores de hoy. COn !resumen ayer paso el resumen del dia anterior. \n"
             "Con !detalle <nombre>, te paso el detalle de algun jugador. Podes omitir el nombre para preguntar el tuyo.\n"
     )
 
