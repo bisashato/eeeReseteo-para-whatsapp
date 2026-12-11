@@ -33,24 +33,29 @@ GAMES = {
     "wordle": {
         "nombre": "Wordle",
         "regex": r"wordle\D+(?P<puzzle>[\d.,]+)\s+(?P<score>[1-6X])/6",
+        "weblink": "https://www.nytimes.com/games/wordle/index.html",
     },
     "pedantle": {
         "nombre": "Pedantle",
         "regex": r"pedantle\D+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)\D+",
+        "weblink": "https://pedantle.certitudes.org/",
     },
     "krillion": {
         "nombre": "Krillion",
         "regex": r"Krillion\s+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)",
         "mayor_es_mejor": True,
+        "weblink": "https://krillion.io/",
     },
     "perceptle": {
         "nombre": "Perceptle",
         "regex": r"Perceptle\s+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)\D+",
         "mayor_es_mejor": True,
+        "weblink": "https://perceptle.com/",
     },
     "pedantango": {
         "nombre": "Pedantango",
         "regex": r"Pedantango\s+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)\D+",
+        "weblink": "https://pedantango.compil.ar/",
     },
     "4x3": {
         "nombre": "4x3",
@@ -60,19 +65,23 @@ GAMES = {
         ),
         "mayor_es_mejor": True,
         "fecha": True,
+        "weblink": "https://www.hankgreen.com/fourbythree/",
     },
     "Size-it-up": {
         "nombre": "Size it Up",
         "regex": r"Size\s+It\s+Up\s+#(?P<puzzle>\d+)\s+Score:\s*(?P<score>\d+)/500",
         "mayor_es_mejor": True,
+        "weblink": "https://magnitudle.com/size-it-up",
     },
     "Poople": {
         "nombre": "Poople",
         "regex": r"Poople\s+#(?P<puzzle>[\d.,]+)\s+(?P<score>\d+|X)\s*/\s*\d+",
+        "weblink": "poople.io",
     },
     "Boludle": {
         "nombre": "Boludle",
         "regex": r"Boludle\D+#(?P<puzzle>[\d.,]+)\s+(?P<score>[1-6X])/6",
+        "weblink": "https://www.boludle.com/",
     },
     "cluesbysam": {
         "nombre": "Clues by Sam",
@@ -81,15 +90,40 @@ GAMES = {
             r".*?\b(?:in\s+)?(?P<score>(?:\d+:)?\d{1,2}:\d{2}|(?:less\s+than\s+)?\d+\s+minutes?)\b"
         ),
         "tiempo": True,
+        "weblink": "https://cluesbysam.com/",
     },
     "Metazooa": {
         "nombre": "Metazooa",
         "regex": r"Animal\D*#(?P<puzzle>[\d.,]+).*?\b(?:was|in)\s+(?P<score>stumped|\d+)\b",
+        "weblink": "https://metazooa.com/play/daily",
     },
     "Huedle": {
         "nombre": "Huedle",
         "regex": r"\bHuedle\s+#(?P<puzzle>[\d.,]+).*?⭐\s*(?P<score>[\d.,]+)\s*/\s*1000",
         "mayor_es_mejor": True,
+        "weblink": "https://www.huedle.uk/",
+    },
+    "MiniCríptico": {
+        "nombre": "Mini Críptico",
+        "regex": r"Mini\s+Cr[ií]ptico\s+#(?P<puzzle>[\d.,]+).*?⛳\s*(?P<score>\d+)\s+ayudas?",
+        "weblink": "https://minicriptico.com",
+    },
+    "MapTap": {
+        "nombre": "MapTap",
+        "regex": r"maptap\.gg\s+(?P<puzzle>[A-Za-z]+\s+\d{1,2}(?:\s*,\s*\d{4})?).*?Final\s+score:\s*(?P<score>[\d.,]+)",
+        "mayor_es_mejor": True,
+        "weblink": "https://www.maptap.gg",
+    },
+    "Chainle": {
+        "nombre": "Chainle",
+        "regex": r"\bChainle\s+#(?P<puzzle>[\d.,]+).*?Beat\s+(?P<score>[\d.,]+)\s*%",
+        "mayor_es_mejor": True,
+        "weblink": "https://chainle.io",
+    },
+    "Catfishing": {
+        "nombre": "Catfishing",
+        "regex": r"catfishing\.net\s*#(?P<puzzle>[\d.,]+)\s*-\s*(?P<score>\d+|X)\s*/\s*\d+",
+        "weblink": "https://catfishing.net",
     },
 }
 
@@ -462,7 +496,11 @@ def cmd_detalle(con, sender, arg):
         (pid, FAIL),
     ).fetchone()["c"]
     hoy = {r["game"] for r in con.execute("SELECT game FROM results WHERE player_id=? AND day=?", (pid, today()))}
-    faltan = [GAMES[g]["nombre"] for g in GAMES if g not in hoy]
+    faltan = [
+        f"{GAMES[g]['nombre']} ({GAMES[g]['weblink']})" if GAMES[g].get("weblink") else GAMES[g]["nombre"]
+        for g in GAMES
+        if g not in hoy
+    ]
 
     filas = con.execute("SELECT game, day FROM results WHERE player_id=?", (pid,)).fetchall()
     racha, mejor_racha = streaks(r["day"] for r in filas)
@@ -481,7 +519,7 @@ def cmd_detalle(con, sender, arg):
         "  ".join(f"{m} {n}" for m, n in medallero.items()),
         f"🎯 Matches: {matches}",
         f"🔥 Racha: {racha} día(s) (mejor: {mejor_racha})",
-        "⏳ Falta jugar hoy: " + (", ".join(faltan) or "nada, cebadito"),
+        "⏳ Falta jugar hoy: " + ("\n".join(faltan) or "nada, cebadito"),
         "\n",
     ]
     if racha_juego:
@@ -496,10 +534,6 @@ def cmd_detalle(con, sender, arg):
             )
             or "—"
         )
-    )
-    out.append(
-        "Por juego: "
-        + (", ".join(f"{GAMES[r['game']]['nombre']} {r['c']}" for r in por_juego if r["game"] in GAMES) or "—")
     )
     return "\n".join(out)
 

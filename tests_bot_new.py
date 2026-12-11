@@ -1,3 +1,6 @@
+# -----GAME SCORES----
+
+
 def wordle(puzzle, score):
     return f"Wordle {puzzle} {score}/6\n⬛🟨⬛⬛⬛\n🟩🟩🟩🟩🟩"
 
@@ -108,3 +111,36 @@ def cluesBySam(fecha, tiempo, dificultad="Tricky"):
         "🟩🟩🟩🟩\n"
         "https://cluesbysam.com"
     )
+
+
+def huedle(puzzle, score, fecha="10 Dec 2026", tiempo="0:58", moves=11):
+    return (
+        f"🎨 Huedle #{puzzle}\n"
+        f"📅 {fecha}\n"
+        f"⭐ {score} / 1000\n"
+        f"⏱️ {tiempo}\n"
+        f"🔀 {moves} moves\n\n"
+        "https://www.huedle.uk?ref=share"
+    )
+
+
+def miniCriptico(puzzle, score):
+    return (
+        f"Mini Críptico #{puzzle} · 11 dic 2026\n"
+        f"⛳ {score} ayudas · par 1 🟢\n"
+        "🔥 racha 1\n\n"
+        "¿La resuelves? Desafía a tus amigos.\n"
+        "https://minicriptico.com/?utm_source=share&utm_campaign=daily_148&utm_medium=copy"
+    )
+
+
+def mapTap(puzzle, score):
+    return f"www.maptap.gg {puzzle}\n" "85💫 89🎉 94🏅 72🫢 84💫\n" f"Final score: {score}"
+
+
+def chainle(puzzle, score):
+    return f"Chainle #{puzzle} · 3,587 🔗\n" f"Beat {score}% of players\n" "🟩🟨🟩🟥🟩\n" "https://chainle.io"
+
+
+def catfishing(puzzle, score):
+    return "catfishing.net\n" f"#{puzzle} - {score}/10\n" "🐟🐟🐟🐈🐟\n" "🐟🐟🐟🐟🐟"
