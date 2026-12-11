@@ -426,7 +426,7 @@ def cmd_ayuda(con):
 
 
 def cmd_listdles(con):
-    games= [f"{GAMES[g]['nombre']} ({GAMES[g]['weblink']})" if GAMES[g].get("weblink") else GAMES[g]["nombre"]"
+    games= [f"- {GAMES[g]['nombre']} ({GAMES[g]['weblink']})" if GAMES[g].get("weblink") else GAMES[g]["nombre"]
         for g in GAMES]
     return "🎮 Juegos que conozco:\n" + "\n".join(games)
 
