@@ -85,24 +85,6 @@ GAMES = {
     },
 }
 
-
-Poople #483 12/6
-⬜⬜⬜⬜
-⬜⬜⬜⬜
-⬜🟫⬜⬜
-⬜🟫⬜⬜
-⬜🟫⬜⬜
-⬜🟫⬜⬜
-⬜🟫🟫⬜
-⬜🟫🟫⬜
-⬜🟫🟫⬜
-⬜🟫🟫⬜
-⬜🟫🟫⬜
-🟫🟫🟫⬜
-🟫🟫🟫🟫
-
-https://poople.io/
-
 def db():
     con = sqlite3.connect(DB_PATH)
     con.row_factory = sqlite3.Row
