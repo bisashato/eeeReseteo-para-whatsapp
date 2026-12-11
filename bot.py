@@ -63,7 +63,7 @@ GAMES = {
     },
     "Size-it-up": {
         "nombre": "Size it Up",
-        "regex": r"Size\sIt\sUp\s+#(?P<puzzle>[\d.,]+)\s+(?P<score>[\d.,]+)/500\D+",
+        "regex": r"Size\s+It\s+Up\s+#(?P<puzzle>\d+)\s+Score:\s*(?P<score>\d+)/500",
         "mayor_es_mejor": True,
     },
     "Poople": {
@@ -84,6 +84,7 @@ GAMES = {
         "regex": r"Animal\D*#(?P<puzzle>[\d.,]+).*?\b(?:was|in)\s+(?P<score>stumped|\d+)\b",
     },
 }
+
 
 def db():
     con = sqlite3.connect(DB_PATH)
@@ -579,19 +580,12 @@ try:
         body = await req.json()
         print("RAW:", body)
         p = body.get("payload") or {}
-        chat = (p.get("from", "")
-                or p.get("chatId")
-                or ((p.get("_data") or {}).get("key") or {}).get("remoteJid"))
+        chat = p.get("from", "") or p.get("chatId") or ((p.get("_data") or {}).get("key") or {}).get("remoteJid")
         if p.get("fromMe"):
             return {"ok": True}
         if GROUP_ID and chat != GROUP_ID:
             return {"ok": True}
-        sender = (
-            p.get("participant")
-            or p.get("author")
-            or (p.get("_data") or {}).get("author")
-            or chat 
-        )
+        sender = p.get("participant") or p.get("author") or (p.get("_data") or {}).get("author") or chat
         name = _pick_name(p)
         mentions = p.get("mentionedIds") or (p.get("_data") or {}).get("mentionedJidList") or []
         print(
