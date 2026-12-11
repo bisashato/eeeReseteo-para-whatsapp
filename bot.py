@@ -76,8 +76,11 @@ GAMES = {
     },
     "cluesbysam": {
         "nombre": "Clues by Sam",
-        "regex": r"#CluesBySam,\s*(?P<puzzle>[A-Za-z]+\s+\d{1,2}\w*\s+\d{4}\s*\(\w+\))\D+?(?P<score>(?:\d+:)?\d{1,2}:\d{2})",
-        "tiempo": True,  # el puntaje se guarda en segundos y se muestra como mm:ss
+        "regex": (
+            r"#CluesBySam,\s*(?P<puzzle>[A-Za-z]+\s+\d{1,2}\w*\s+\d{4}\s*\([^)]+\))"
+            r".*?\b(?:in\s+)?(?P<score>(?:\d+:)?\d{1,2}:\d{2}|(?:less\s+than\s+)?\d+\s+minutes?)\b"
+        ),
+        "tiempo": True,
     },
     "Metazooa": {
         "nombre": "Metazooa",
@@ -175,12 +178,21 @@ def parse_score(raw):
     "12" -> 12 | "X" -> FAIL | "85.5" o "85,5" -> 85.5 (hasta 2 decimales)
     "1,234" o "1.234" -> 1234 (separador de miles: grupos de 3 dígitos)
     """
-    raw = raw.strip(".,")  # un punto o coma de fin de oración
+    raw = raw.strip(".,").strip()  # un punto o coma de fin de oración
     if raw.upper() in ("X", "STUMPED"):
         return FAIL
+
     t = re.fullmatch(r"(?:(\d+):)?(\d{1,2}):(\d{2})", raw)
     if t:  # tiempo -> segundos
         return int(t.group(1) or 0) * 3600 + int(t.group(2)) * 60 + int(t.group(3))
+
+    m_min = re.fullmatch(r"(?:less\s+than\s+)?(\d+)\s+minutes?", raw, re.IGNORECASE)
+    if m_min:
+        mins = int(m_min.group(1))
+        if raw.lower().startswith("less than"):
+            return max(1, mins * 60 - 1)  # ej: <10 min -> 599s (09:59)
+        return mins * 60
+
     if re.fullmatch(r"\d+", raw):
         return int(raw)
     if re.fullmatch(r"\d{1,3}([.,]\d{3})+", raw):

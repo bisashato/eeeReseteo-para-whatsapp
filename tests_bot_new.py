@@ -3,34 +3,108 @@ def wordle(puzzle, score):
 
 
 def pedantle(puzzle, guesses):
-    return (
-        f"i found #Pedantle #{puzzle} in {guesses} guesses\n",
-        "🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟧🟧🟧🟧🟧🟧🟥🟥\n",
-        "https://pedantle.certitudes.org/",
+    return "\n".join(
+        [
+            f"i found #Pedantle #{puzzle} in {guesses} guesses",
+            "🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟧🟧🟧🟧🟧🟧🟥🟥",
+            "https://pedantle.certitudes.org/",
+        ]
     )
 
 
 def pedantango(puzzle, guesses):
-    return (
-        f"pedantango #{puzzle} lo saque en {guesses} intentos\n",
-        "🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟧🟧🟧🟧🟧🟧🟥🟥\n",
-        "https://pedantango.compil.ar",
+    return "\n".join(
+        [
+            f"pedantango #{puzzle} lo saque en {guesses} intentos",
+            "🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟧🟧🟧🟧🟧🟧🟥🟥",
+            "https://pedantango.compil.ar",
+        ]
     )
 
 
-def perceptle(puzzle, pts):
-    return (f"Perceptle #{puzzle} - A({pts})", "🔢 92  🎯 69  📐 99  🥁 93  ✂️ 100", "https://perceptle.com")
+def perceptle(puzzle, score):
+    return "\n".join(
+        [
+            f"Perceptle #{puzzle} - A({score})",
+            "🔢 92  🎯 69  📐 99  🥁 93  ✂️ 100",
+            "https://perceptle.com",
+        ]
+    )
 
 
 def krillion(puzzle, score):
-    return (f"Krillion 6767 #{puzzle} ⭐\n", f"{score}", "🦑🦑🫧🫧🫧🐟🦑")
+    return "\n".join(
+        [
+            f"Krillion 6767 #{puzzle} ⭐",
+            f"{score}",
+            "🦑🦑🫧🫧🫧🐟🦑",
+        ]
+    )
 
-def cuatrox3(puzzle,score):
-    return (f"{puzzle} \n{score} points - No mistakes",
-            "🟦🟦🌟\n🟨🟨🌟\n🟩🌟🟩\n🟪🌟🟪\n",
-            "https://4x3.fun",)
 
-def sizeItUp(puzzle,score):
-    return (f"Size It Up\n#{puzzle} \nScore:{score}/500",
-            "🟥🟥🟥⬜⬜ 64\n🟥🟥🟥⬜⬜ 53\n🟥🟥⬜⬜⬜ 39\n🟥🟥🟥🟥⬜ 86\n🟥🟥⬜⬜⬜ 49\",
-            "https://magnitudle.com/size-it-up")
+def cuatrox3(puzzle, score):
+    return "\n".join(
+        [
+            f"{puzzle}",
+            f"{score} points - No mistakes",
+            "🟦🟦🌟\n🟨🟨🌟\n🟩🌟🟩\n🟪🌟🟪",
+            "https://4x3.fun",
+        ]
+    )
+
+
+def sizeItUp(puzzle, score):
+    return "\n".join(
+        [
+            "Size It Up",
+            f"#{puzzle}",
+            "",
+            f"Score: {score}/500",
+            "",
+            "🟥🟥🟥⬜⬜ 64",
+            "🟥🟥🟥⬜⬜ 53",
+            "🟥🟥⬜⬜⬜ 39",
+            "🟥🟥🟥🟥⬜ 86",
+            "🟥🟥⬜⬜⬜ 49",
+            "",
+            "https://magnitudle.com/size-it-up",
+        ]
+    )
+
+
+def poople(puzzle, score, fecha="12/6"):
+    return "\n".join(
+        [
+            f"Poople #{puzzle} {fecha}",
+            "⬜⬜⬜⬜",
+            "🟫🟫🟫⬜",
+            f"{score}",
+            "",
+            "https://poople.io/",
+        ]
+    )
+
+
+def boludle(puzzle, score):
+    return "\n".join(
+        [
+            f"boludle.com #{puzzle} {score}",
+            "",
+            "⬜⬜⬜⬜🟨",
+            "🟩🟩🟩🟩🟩",
+            "",
+            "#boludle",
+        ]
+    )
+
+
+def cluesBySam(fecha, tiempo, dificultad="Tricky"):
+    return (
+        f"I solved the daily #CluesBySam, {fecha} ({dificultad}), {tiempo}\n"
+        "🟩🟨🟩🟠\n"
+        "🟩🟩🟩🟩\n"
+        "🟩🟩🟨🟩\n"
+        "🟨🟩🟩🟩\n"
+        "🟩🟩🟩🟩\n"
+        "https://cluesbysam.com"
+    )
