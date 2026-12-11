@@ -86,6 +86,11 @@ GAMES = {
         "nombre": "Metazooa",
         "regex": r"Animal\D*#(?P<puzzle>[\d.,]+).*?\b(?:was|in)\s+(?P<score>stumped|\d+)\b",
     },
+    "Huedle": {
+        "nombre": "Huedle",
+        "regex": r"\bHuedle\s+#(?P<puzzle>[\d.,]+).*?⭐\s*(?P<score>[\d.,]+)\s*/\s*1000",
+        "mayor_es_mejor": True,
+    },
 }
 
 
