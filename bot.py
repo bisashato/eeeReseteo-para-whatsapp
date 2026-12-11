@@ -12,7 +12,12 @@ from datetime import datetime, date, timedelta
 from zoneinfo import ZoneInfo
 import asyncio
 from contextlib import asynccontextmanager
+from pathlib import Path
 
+env = Path(__file__).resolve().parent/".env"
+if env.exists():
+    for k,v in (line.split("=",1) for line in env.read_text().splitlines() if "=" in line and not line.lstrip().startswith("#")):
+        os.environ[k.strip()]=v.strip().strip("''").strip('""')
 ADMIN = os.getenv("ADMIN_NAME", "el admin")
 TZ = ZoneInfo("America/Argentina/Buenos_Aires")
 DB_PATH = os.getenv("DB_PATH", "dledles.db")
