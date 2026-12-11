@@ -1,0 +1,1749 @@
+8/12/2026, 8:39 p. m. - Los mensajes y las llamadas están cifrados de extremo a extremo. Solo las personas en este chat pueden leerlos, escucharlos o compartirlos. *Más información*
+8/12/2026, 8:39 p. m. - Creaste este grupo
+8/12/2026, 8:39 p. m. - Se añadió a Sasha.
+8/12/2026, 8:40 p. m. - Sasha: hola
+8/12/2026, 8:44 p. m. - Sasha: Wordle 1,998 X/6
+
+⬛⬛⬛⬛🟨
+⬛🟨⬛⬛⬛
+⬛🟨🟨⬛⬛
+🟨⬛⬛⬛🟨
+🟨⬛⬛⬛⬛
+⬛⬛⬛🟨🟩
+8/12/2026, 8:44 p. m. - Leaderbordle: ✅ Wordle #1998: X → 173702050217997
+8/12/2026, 8:46 p. m. - Sasha: Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+WEBHOOK: {'from': '120363432531334464@g.us', 'participant': '173702050217997@lid', 'fromMe': False, 'body': 'Wordle 1,998 X/6\n\n⬛⬛⬛⬛🟨\n⬛🟨⬛⬛⬛\n⬛🟨🟨⬛⬛\n🟨⬛⬛⬛🟨\n🟨⬛⬛⬛⬛\n⬛⬛⬛🟨🟩'}
+INFO:     172.26.0.2:58132 - "POST /webhook HTTP/1.1" 200 OK
+8/12/2026, 8:46 p. m. - Leaderbordle: Ya tenía cargado tu Wordle #1998 👍
+8/12/2026, 8:47 p. m. - Sasha: !resumen
+8/12/2026, 8:47 p. m. - Leaderbordle: 📊 Resumen de hoy (2026-12-08)
+
+*Wordle* #1998
+▫️ 173702050217997: X
+8/12/2026, 8:47 p. m. - Sasha: !resumen
+8/12/2026, 8:47 p. m. - Leaderbordle: 📊 Resumen de hoy (2026-12-08)
+
+*Wordle* #1998
+▫️ 173702050217997: X
+8/12/2026, 8:52 p. m. - Sasha: !nombre
+8/12/2026, 8:52 p. m. - Sasha: !nombre
+8/12/2026, 8:54 p. m. - Sasha: !nombre
+8/12/2026, 8:57 p. m. - Sasha: !nombre
+8/12/2026, 8:58 p. m. - Sasha: !resumen
+8/12/2026, 8:58 p. m. - Leaderbordle: 📊 Resumen de hoy (2026-12-08)
+
+*Wordle* #1998
+▫️ 173702050217997: X
+8/12/2026, 8:59 p. m. - Sasha: !nombre
+8/12/2026, 8:59 p. m. - Leaderbordle: Usá: !nombre <como querés que te llame>
+8/12/2026, 9:00 p. m. - Sasha: !detalle sasha
+8/12/2026, 9:00 p. m. - Leaderbordle: No encuentro a 'sasha'
+8/12/2026, 9:01 p. m. - Sasha: hola
+8/12/2026, 9:01 p. m. - Sasha: !detalle
+8/12/2026, 9:01 p. m. - Leaderbordle: Usá: !detalle <nombre>
+8/12/2026, 9:02 p. m. - Sasha: !detalle sasha
+8/12/2026, 9:02 p. m. - Leaderbordle: No encuentro a 'sasha'
+8/12/2026, 9:02 p. m. - Sasha: !resumen
+8/12/2026, 9:02 p. m. - Leaderbordle: 📊 Resumen de hoy (2026-12-08)
+
+*Wordle* #1998
+▫️ 173702050217997: X
+8/12/2026, 9:04 p. m. - Sasha: hola
+8/12/2026, 9:04 p. m. - Sasha: !resumen
+8/12/2026, 9:04 p. m. - Leaderbordle: 📊 Resumen de hoy (2026-12-08)
+
+*Wordle* #1998
+▫️ Sasha: X
+8/12/2026, 9:06 p. m. - Sasha: !detalle
+8/12/2026, 9:06 p. m. - Leaderbordle: No encuentro a 'None'
+8/12/2026, 9:07 p. m. - Sasha: !detalle
+8/12/2026, 9:07 p. m. - Leaderbordle: No encuentro a 'None'
+8/12/2026, 9:08 p. m. - Sasha: !detalle
+8/12/2026, 9:09 p. m. - Sasha: !detalle
+8/12/2026, 9:09 p. m. - Sasha: !detalle
+8/12/2026, 9:11 p. m. - Sasha: !detalle
+8/12/2026, 9:11 p. m. - Leaderbordle: No encuentro a ''
+8/12/2026, 9:11 p. m. - Sasha: !detalle
+8/12/2026, 9:11 p. m. - Leaderbordle: No encuentro a ''
+8/12/2026, 9:13 p. m. - Sasha: !detalle
+8/12/2026, 9:13 p. m. - Leaderbordle: No encuentro a ''
+8/12/2026, 9:14 p. m. - Sasha: !detalle
+8/12/2026, 9:14 p. m. - Leaderbordle: No encuentro a ''
+8/12/2026, 9:14 p. m. - Sasha: !detalle
+8/12/2026, 9:15 p. m. - Leaderbordle: No encuentro a ''
+8/12/2026, 9:16 p. m. - Sasha: !detalle
+8/12/2026, 9:16 p. m. - Leaderbordle: No encuentro a ''
+8/12/2026, 9:17 p. m. - Sasha: !detalle
+8/12/2026, 9:17 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 1
+🥇 Oros: 0
+🎯 Matches: 0
+🏆 Records: —
+Por juego: Wordle 1
+⏳ Falta jugar hoy: Pedantle, Krillion
+8/12/2026, 9:18 p. m. - Sasha: !detalle Sasha
+8/12/2026, 9:18 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 1
+🥇 Oros: 0
+🎯 Matches: 0
+🏆 Records: —
+Por juego: Wordle 1
+⏳ Falta jugar hoy: Pedantle, Krillion
+8/12/2026, 9:18 p. m. - Sasha: hola
+8/12/2026, 9:18 p. m. - Sasha: !detalle
+8/12/2026, 9:18 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 0
+🥇 Oros: 0
+🎯 Matches: 0
+🏆 Records: —
+Por juego: —
+⏳ Falta jugar hoy: Wordle, Pedantle, Krillion
+8/12/2026, 9:18 p. m. - Sasha: Wordle 1,998 X/6
+
+⬛⬛⬛⬛🟨
+⬛🟨⬛⬛⬛
+⬛🟨🟨⬛⬛
+🟨⬛⬛⬛🟨
+🟨⬛⬛⬛⬛
+⬛⬛⬛🟨🟩
+8/12/2026, 9:18 p. m. - Sasha: !detalle
+8/12/2026, 9:18 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 1
+🥇 Oros: 0
+🎯 Matches: 0
+🏆 Records: —
+Por juego: Wordle 1
+⏳ Falta jugar hoy: Pedantle, Krillion
+8/12/2026, 9:18 p. m. - Sasha: !resumen
+8/12/2026, 9:18 p. m. - Leaderbordle: 📊 Resumen de hoy (2026-12-08)
+
+*Wordle* #1998
+▫️ Sasha: X
+8/12/2026, 9:22 p. m. - Sasha: !detalle
+8/12/2026, 9:22 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 1
+🥇 Oros: 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+Racha por juego: Wordle 1
+🏆 Records: —
+Por juego: Wordle 1
+⏳ Falta jugar hoy: Pedantle, Krillion
+8/12/2026, 9:28 p. m. - Sasha: Krillion #146 🦐
+420
+
+🫧🦑🏮🦑🦑🦑🏮
+8/12/2026, 9:28 p. m. - Sasha: !detalle
+8/12/2026, 9:28 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 2
+🥇 Oros: 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+Racha por juego: Wordle 1, Krillion 1
+🏆 Records: Krillion 4
+Por juego: Krillion 1, Wordle 1
+⏳ Falta jugar hoy: Pedantle
+8/12/2026, 9:31 p. m. - Sasha: Perceptle #144 - A (91)
+🔢 92  🎯 69  📐 99  🥁 93  ✂️ 100
+8/12/2026, 9:31 p. m. - Leaderbordle: ⚠️ Hay algun error en el mensaje y no puedo leer el resultado de tu Perceptle de hoy. Revisa el mensaje (que aparexca tal cual lo pega el juego) y reintentalo
+8/12/2026, 9:32 p. m. - Sasha: Perceptle #144 - A (91)
+🔢 92  🎯 69  📐 99  🥁 93  ✂️ 100
+8/12/2026, 9:32 p. m. - Leaderbordle: ⚠️ Hay algun error en el mensaje y no puedo leer el resultado de tu Perceptle de hoy. Revisa el mensaje (que aparexca tal cual lo pega el juego) y reintentalo
+8/12/2026, 9:32 p. m. - Sasha: Perceptle #144 - A (91)
+🔢 92  🎯 69  📐 99  🥁 93  ✂️ 100
+8/12/2026, 9:32 p. m. - Leaderbordle: ⚠️ Hay algun error en el mensaje y no puedo leer el resultado de tu Perceptle de hoy. Revisa el mensaje (que aparexca tal cual lo pega el juego) y reintentalo
+8/12/2026, 9:35 p. m. - Sasha: Perceptle #144 - A (91)
+🔢 92  🎯 69  📐 99  🥁 93  ✂️ 100
+8/12/2026, 9:36 p. m. - Sasha: !detalle
+8/12/2026, 9:36 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 3
+🥇 Oros: 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+Racha por juego: Wordle 1, Krillion 1, Perceptle 1
+🏆 Records: Krillion 4, Perceptle 91
+Por juego: Krillion 1, Perceptle 1, Wordle 1
+⏳ Falta jugar hoy: Pedantle
+8/12/2026, 9:37 p. m. - Sasha: pedantango #44 · lo saqué en 25 intentos
+🟩🟩🟩🟩🟩🟧🟧🟧🟧🟧🟧🟧🟥🟥🟥🟥🟥🟥🟥🟥
+8/12/2026, 9:37 p. m. - Sasha: !detalle
+8/12/2026, 9:37 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 4
+🥇 Oros: 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+Racha por juego: Wordle 1, Krillion 1, Perceptle 1, Pedantango 1
+🏆 Records: Krillion 4, Pedantango 25, Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Perceptle 1, Wordle 1
+⏳ Falta jugar hoy: Pedantle
+8/12/2026, 9:38 p. m. - Sasha: !detalle
+8/12/2026, 9:38 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 4
+🥇 Oros: 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+Racha por juego: Wordle 1
+, Krillion 1
+, Perceptle 1
+, Pedantango 1
+
+🏆 Records: Krillion 4, Pedantango 25, Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Perceptle 1, Wordle 1
+⏳ Falta jugar hoy: Pedantle
+8/12/2026, 9:39 p. m. - Sasha: !detalle
+8/12/2026, 9:39 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 4
+🥇 Oros: 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+Racha por juego: Wordle 1, 
+Krillion 1, 
+Perceptle 1, 
+Pedantango 1
+🏆 Records: Krillion 4, Pedantango 25, Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Perceptle 1, Wordle 1
+⏳ Falta jugar hoy: Pedantle
+8/12/2026, 9:39 p. m. - Sasha: !detalle
+8/12/2026, 9:39 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 4
+🥇 Oros: 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+Racha por juego: Wordle 1
+Krillion 1
+Perceptle 1
+Pedantango 1
+🏆 Records: Krillion 4, Pedantango 25, Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Perceptle 1, Wordle 1
+⏳ Falta jugar hoy: Pedantle
+8/12/2026, 9:39 p. m. - Sasha: !detalle
+8/12/2026, 9:39 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 4
+🥇 Oros: 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+Racha por juego: 
+Wordle 1
+Krillion 1
+Perceptle 1
+Pedantango 1
+🏆 Records: Krillion 4, Pedantango 25, Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Perceptle 1, Wordle 1
+⏳ Falta jugar hoy: Pedantle
+8/12/2026, 9:40 p. m. - Sasha: !detalle
+8/12/2026, 9:40 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 4
+🥇 Oros: 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+Racha por juego: 
+Wordle 1
+ -Krillion 1
+ -Perceptle 1
+ -Pedantango 1
+🏆 Records: Krillion 4, Pedantango 25, Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Perceptle 1, Wordle 1
+⏳ Falta jugar hoy: Pedantle
+8/12/2026, 9:41 p. m. - Sasha: !detalle
+8/12/2026, 9:41 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 4
+🥇 Oros: 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+Racha por juego: 
+-Wordle 1
+ -Krillion 1
+ -Perceptle 1
+ -Pedantango 1
+
+🏆 Records: Krillion 4, Pedantango 25, Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Perceptle 1, Wordle 1
+⏳ Falta jugar hoy: Pedantle
+8/12/2026, 9:42 p. m. - Sasha: !detalle
+8/12/2026, 9:42 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 4
+🥇 Oros: 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+🗓️Racha por juego: 
+-Wordle 1
+ -Krillion 1
+ -Perceptle 1
+ -Pedantango 1
+
+🏆 Records: Krillion 4
+ -Pedantango 25
+ -Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Perceptle 1, Wordle 1
+⏳ Falta jugar hoy: Pedantle
+8/12/2026, 9:42 p. m. - Sasha: !detalle
+8/12/2026, 9:42 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 4
+🥇 Oros: 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+🗓️Racha por juego: 
+-Wordle 1
+ -Krillion 1
+ -Perceptle 1
+ -Pedantango 1
+
+🏆 Records: Krillion 4
+ -Pedantango 25
+ -Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Perceptle 1, Wordle 1
+⏳ Falta jugar hoy: Pedantle
+8/12/2026, 9:47 p. m. - Sasha: I found #pedantle #1664 in 216 guesses!
+🟩🟩🟩🟩🟩🟩🟩🟩🟩🟧🟧🟧🟧🟧🟧🟥🟥🟥🟥🟥
+8/12/2026, 9:47 p. m. - Sasha: !detalle
+8/12/2026, 9:47 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 5
+🥇 Oros: 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+🗓️ Racha por juego: 
+-Wordle 1
+ -Pedantle 1
+ -Krillion 1
+ -Perceptle 1
+ -Pedantango 1
+
+🏆 Records: 
+ -Krillion 4
+ -Pedantango 25
+ -Pedantle 216
+ -Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Pedantle 1, Perceptle 1, Wordle 1
+⏳ Falta jugar hoy: nada, ¡completo!
+8/12/2026, 9:49 p. m. - Sasha: !detalle
+8/12/2026, 9:49 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 5
+🥇 Oros: 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: nada, cebadito
+🗓️ Racha por juego: 
+-Wordle 1
+ -Pedantle 1
+ -Krillion 1
+ -Perceptle 1
+ -Pedantango 1
+
+🏆 Records: 
+ -Krillion 4
+ -Pedantango 25
+ -Pedantle 216
+ -Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Pedantle 1, Perceptle 1, Wordle 1
+8/12/2026, 9:49 p. m. - Sasha: !detalle
+8/12/2026, 9:49 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 5
+🥇 Oros: 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: nada, cebadito
+
+
+🗓️ Racha por juego: 
+-Wordle 1
+ -Pedantle 1
+ -Krillion 1
+ -Perceptle 1
+ -Pedantango 1
+
+🏆 Records: 
+ -Krillion 4
+ -Pedantango 25
+ -Pedantle 216
+ -Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Pedantle 1, Perceptle 1, Wordle 1
+9/12/2026, 12:22 a. m. - Sasha: !detalle
+9/12/2026, 12:22 a. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 5
+🥇 0  🥈 0  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Wordle, Pedantle, Krillion, Perceptle, Pedantango, 4x3, Size it Up, Poople, Boludle, Boludle
+
+
+🗓️ Racha por juego: 
+-Wordle 1
+ -Pedantle 1
+ -Krillion 1
+ -Perceptle 1
+ -Pedantango 1
+
+🏆 Records: 
+ -Krillion 4
+ -Pedantango 25
+ -Pedantle 216
+ -Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Pedantle 1, Perceptle 1, Wordle 1
+9/12/2026, 12:22 a. m. - Sasha: !ayuda
+9/12/2026, 12:22 a. m. - Sasha: !listdles
+9/12/2026, 12:22 a. m. - Leaderbordle: 🎮 Juegos que conozco:
+• Wordle
+• Pedantle
+• Krillion
+• Perceptle
+• Pedantango
+• 4x3
+• Size it Up
+• Poople
+• Boludle
+• Boludle
+9/12/2026, 12:29 a. m. - Sasha: !ayuda
+9/12/2026, 12:30 a. m. - Leaderbordle: Con !ayuda, te sale este mismo mensaje.
+Con !juegos te puedo pasar una lista de los jeugos que conozcoCon !resumen, te paso el resumen de todos los jugadores de hoyCon !detalle <nombre>, te paso el detalle de algun jugador. Podes omitir el nombre para preguntar el tuyo 
+9/12/2026, 12:30 a. m. - Sasha: !juegos
+9/12/2026, 12:30 a. m. - Leaderbordle: 🎮 Juegos que conozco:
+• Wordle
+• Pedantle
+• Krillion
+• Perceptle
+• Pedantango
+• 4x3
+• Size it Up
+• Poople
+• Boludle
+• Metazooa
+9/12/2026, 12:37 a. m. - Sasha: !detalle
+9/12/2026, 12:41 a. m. - Cambiaste la imagen del grupo.
+9/12/2026, 12:42 a. m. - Cambiaste la imagen del grupo.
+9/12/2026, 12:44 a. m. - Sasha: !detalle
+9/12/2026, 12:44 a. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 5
+🥇 0  🥈 0  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Wordle, Pedantle, Krillion, Perceptle, Pedantango, 4x3, Size it Up, Poople, Boludle, Metazooa, Mini Criptico
+
+
+🗓️ Racha por juego: 
+-Wordle 1
+ -Pedantle 1
+ -Krillion 1
+ -Perceptle 1
+ -Pedantango 1
+
+🏆 Records: 
+ -Krillion 4
+ -Pedantango 25
+ -Pedantle 216
+ -Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Pedantle 1, Perceptle 1, Wordle 1
+9/12/2026, 12:45 a. m. - Sasha: !juegos
+9/12/2026, 12:46 a. m. - Leaderbordle: 🎮 Juegos que conozco:
+• Wordle
+• Pedantle
+• Krillion
+• Perceptle
+• Pedantango
+• 4x3
+• Size it Up
+• Poople
+• Boludle
+• Metazooa
+• Mini Criptico
+9/12/2026, 12:47 a. m. - Sasha: Mini Críptico #146 · 9 dic 2026
+⛳ 0 ayudas · par 1 🟢
+🔥 racha 0
+
+¿La resuelves? Desafía a tus amigos.
+https://minicriptico.com/?utm_source=share&utm_campaign=daily_146&utm_medium=copy
+9/12/2026, 12:47 a. m. - Sasha: !detalle
+9/12/2026, 12:47 a. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 5
+🥇 0  🥈 0  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Wordle, Pedantle, Krillion, Perceptle, Pedantango, 4x3, Size it Up, Poople, Boludle, Metazooa, Mini Criptico
+
+
+🗓️ Racha por juego: 
+-Wordle 1
+ -Pedantle 1
+ -Krillion 1
+ -Perceptle 1
+ -Pedantango 1
+
+🏆 Records: 
+ -Krillion 4
+ -Pedantango 25
+ -Pedantle 216
+ -Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Pedantle 1, Perceptle 1, Wordle 1
+9/12/2026, 12:51 a. m. - Sasha: Mini Críptico #146 · 9 dic 2026
+⛳ 0 ayudas · par 1 🟢
+🔥 racha 0
+
+¿La resuelves? Desafía a tus amigos.
+https://minicriptico.com/?utm_source=share&utm_campaign=daily_146&utm_medium=copy
+9/12/2026, 12:51 a. m. - Sasha: !detalle
+9/12/2026, 12:51 a. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 5
+🥇 0  🥈 0  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Wordle, Pedantle, Krillion, Perceptle, Pedantango, 4x3, Size it Up, Poople, Boludle, Metazooa, Mini Criptico
+
+
+🗓️ Racha por juego: 
+-Wordle 1
+ -Pedantle 1
+ -Krillion 1
+ -Perceptle 1
+ -Pedantango 1
+
+🏆 Records: 
+ -Krillion 4
+ -Pedantango 25
+ -Pedantle 216
+ -Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Pedantle 1, Perceptle 1, Wordle 1
+9/12/2026, 12:53 a. m. - Sasha: Mini Críptico #146 · 9 dic 2026
+⛳ 0 ayudas · par 1 🟢
+🔥 racha 0
+
+¿La resuelves? Desafía a tus amigos.
+https://minicriptico.com/?utm_source=share&utm_campaign=daily_146&utm_medium=copy
+9/12/2026, 12:54 a. m. - Sasha: Mini Críptico #146 · 9 dic 2026
+⛳ 0 ayudas · par 1 🟢
+🔥 racha 0
+
+¿La resuelves? Desafía a tus amigos.
+https://minicriptico.com/?utm_source=share&utm_campaign=daily_146&utm_medium=copy
+9/12/2026, 12:54 a. m. - Sasha: ! detalle
+9/12/2026, 12:54 a. m. - Sasha: !detalle
+9/12/2026, 12:54 a. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 5
+🥇 0  🥈 0  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Wordle, Pedantle, Krillion, Perceptle, Pedantango, 4x3, Size it Up, Poople, Boludle, Metazooa, Mini Criptico
+
+
+🗓️ Racha por juego: 
+-Wordle 1
+ -Pedantle 1
+ -Krillion 1
+ -Perceptle 1
+ -Pedantango 1
+
+🏆 Records: 
+ -Krillion 4
+ -Pedantango 25
+ -Pedantle 216
+ -Perceptle 91
+Por juego: Krillion 1, Pedantango 1, Pedantle 1, Perceptle 1, Wordle 1
+9/12/2026, 12:55 a. m. - Sasha: Mini Críptico #146 · 9 dic 2026
+⛳ 0 ayudas · par 1 🟢
+🔥 racha 0
+
+¿La resuelves? Desafía a tus amigos.
+https://minicriptico.com/?utm_source=share&utm_campaign=daily_146&utm_medium=copy
+9/12/2026, 12:55 a. m. - Sasha: !detalle
+9/12/2026, 12:55 a. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 6
+🥇 0  🥈 0  🥉 0
+🎯 Matches: 0
+🔥 Racha: 2 día(s) (mejor: 2)
+⏳ Falta jugar hoy: Wordle, Pedantle, Krillion, Perceptle, Pedantango, 4x3, Size it Up, Poople, Boludle, Metazooa
+
+
+🗓️ Racha por juego: 
+-Wordle 1
+ -Pedantle 1
+ -Krillion 1
+ -Perceptle 1
+ -Pedantango 1
+ -Mini Criptico 1
+
+🏆 Records: 
+ -Mini Criptico 0
+ -Krillion 4
+ -Pedantango 25
+ -Pedantle 216
+ -Perceptle 91
+Por juego: Mini Criptico 1, Krillion 1, Pedantango 1, Pedantle 1, Perceptle 1, Wordle 1
+9/12/2026, 1:00 a. m. - Sasha: Poople #481 5/5
+⬜⬜⬜⬜
+⬜⬜🟫⬜
+⬜⬜🟫🟫
+⬜⬜🟫🟫
+⬜🟫🟫🟫
+🟫🟫🟫🟫
+
+https://poople.io/
+9/12/2026, 1:00 a. m. - Leaderbordle: ⚠️ Hay algun error en el mensaje y no puedo leer el resultado de tu Poople de hoy. Revisa el mensaje (que aparezca tal cual lo pega el juego) y reintentalo
+9/12/2026, 1:00 a. m. - Sasha: Poople #481 5/5
+⬜⬜⬜⬜
+⬜⬜🟫⬜
+⬜⬜🟫🟫
+⬜⬜🟫🟫
+⬜🟫🟫🟫
+🟫🟫🟫🟫
+
+https://poople.io/
+9/12/2026, 1:01 a. m. - Sasha: ! detalle
+9/12/2026, 1:01 a. m. - Sasha: !detalle
+9/12/2026, 1:01 a. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 7
+🥇 0  🥈 0  🥉 0
+🎯 Matches: 0
+🔥 Racha: 2 día(s) (mejor: 2)
+⏳ Falta jugar hoy: Wordle, Pedantle, Krillion, Perceptle, Pedantango, 4x3, Size it Up, Boludle, Metazooa
+
+
+🗓️ Racha por juego: 
+-Wordle 1
+ -Pedantle 1
+ -Krillion 1
+ -Perceptle 1
+ -Pedantango 1
+ -Poople 1
+ -Mini Criptico 1
+
+🏆 Records: 
+ -Mini Criptico 0
+ -Poople 5
+ -Krillion 4
+ -Pedantango 25
+ -Pedantle 216
+ -Perceptle 91
+Por juego: Mini Criptico 1, Poople 1, Krillion 1, Pedantango 1, Pedantle 1, Perceptle 1, Wordle 1
+9/12/2026, 1:14 a. m. - ‎Ale FEM se unió con el enlace del grupo.
+9/12/2026, 1:14 a. m. - Cualquier persona en este grupo puede invitar a nuevos miembros con un enlace del grupo.
+9/12/2026, 1:47 a. m. - Se añadió a Froncisco FEM.
+9/12/2026, 1:47 a. m. - ‎Froncisco FEM se unió con el enlace del grupo.
+9/12/2026, 1:47 a. m. - Froncisco FEM: Krillion ∞ #1 🦐
+275
+
+🫧🐟🏮⬛🐟🦑🦑
+9/12/2026, 1:47 a. m. - Leaderbordle: ⚠️ Hay algun error en el mensaje y no puedo leer el resultado de tu Krillion de hoy. Revisa el mensaje (que aparezca tal cual lo pega el juego) y reintentalo
+9/12/2026, 1:48 a. m. - Sasha: que verga es un krillion infinito
+9/12/2026, 1:48 a. m. - Froncisco FEM: Soy gaga
+9/12/2026, 1:48 a. m. - Sasha: mándalo sin el emoji de infinito a ver si lo toma
+9/12/2026, 1:48 a. m. - Froncisco FEM: Y mande al infinito
+9/12/2026, 1:48 a. m. - Froncisco FEM: Banca que haga el de mañana que es en 10 minutos
+9/12/2026, 1:49 a. m. - Sasha: podes mandar ese tmb
+9/12/2026, 1:49 a. m. - Froncisco FEM: Krillion #146 🦐
+395
+
+🫧🦑🦑🦑🏮🦑🦑
+9/12/2026, 1:49 a. m. - Sasha: dsp lo arreglo
+9/12/2026, 1:49 a. m. - Froncisco FEM: Que reaccione el señor bordle
+9/12/2026, 1:50 a. m. - Sasha: !detalle @⁨Froncisco FEM⁩
+9/12/2026, 1:50 a. m. - Leaderbordle: 👤 *Fran*
+Partidas: 1
+🥇 1  🥈 0  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Wordle, Pedantle, Perceptle, Pedantango, 4x3, Size it Up, Poople, Boludle, Metazooa, Mini Criptico
+
+
+🗓️ Racha por juego: 
+-Krillion 1
+
+🏆 Records: 
+ -Krillion 3
+Por juego: Krillion 1
+9/12/2026, 1:50 a. m. - Sasha: te lo tomo!
+9/12/2026, 1:50 a. m. - Froncisco FEM: God
+9/12/2026, 1:50 a. m. - Sasha: no avisa si llega bien xq serian muchos mensajes
+9/12/2026, 1:50 a. m. - Froncisco FEM: Perceptle #144 - A (90)
+🔢 85  🎯 92  📐 99  🥁 79  ✂️ 94
+https://perceptle.com
+9/12/2026, 1:52 a. m. - Sasha: !ayuda
+9/12/2026, 1:52 a. m. - Leaderbordle: Con !ayuda, te sale este mismo mensaje.
+Con !juegos te puedo pasar una lista de los jeugos que conozco
+Con !resumen, te paso el resumen de todos los jugadores de hoy
+Con !detalle <nombre>, te paso el detalle de algun jugador. 
+            Podes omitir el nombre para preguntar el tuyo.
+
+9/12/2026, 1:52 a. m. - Sasha: !resumen
+9/12/2026, 1:52 a. m. - Leaderbordle: 📊 Resumen de hoy (2026-12-09)
+
+*Krillion* #146
+▫️ Fran: 3
+
+*Perceptle* #144
+▫️ Fran: 90
+
+*Poople* #481
+▫️ Sasha: 5
+
+*Mini Criptico* #146
+▫️ Sasha: 0
+9/12/2026, 1:53 a. m. - Sasha: Perceptle #144 - A (91)
+🔢 92  🎯 69  📐 99  🥁 93  ✂️ 100
+9/12/2026, 1:53 a. m. - Leaderbordle: ⚠️ Ya tenía cargado tu Perceptle #144, no lo pisé.
+9/12/2026, 1:53 a. m. - Sasha: ah no lo toma como de hoy xq lo cargue ayer :( tengo q ver eso tmb
+9/12/2026, 1:54 a. m. - Froncisco FEM: Wordle 1,999 6/6
+
+⬛⬛⬛⬛🟨
+⬛⬛⬛⬛⬛
+⬛🟨🟨🟨⬛
+🟨⬛🟩🟩⬛
+⬛⬛🟨⬛🟩
+🟩🟩🟩🟩🟩
+9/12/2026, 1:54 a. m. - ‎Feli FEM se unió con el enlace del grupo.
+9/12/2026, 1:54 a. m. - Froncisco FEM: Tendrianque tomar los del mismo numero
+9/12/2026, 1:55 a. m. - Feli FEM: Gork
+9/12/2026, 1:55 a. m. - Froncisco FEM: Manda tus scores
+9/12/2026, 1:55 a. m. - Feli FEM: No hice nada todavía
+9/12/2026, 1:55 a. m. - Feli FEM: Me estaba por ir a dormir y vi esto
+9/12/2026, 1:55 a. m. - Froncisco FEM: En 5 minutos se resetea el krillion!!
+9/12/2026, 1:55 a. m. - Feli FEM: No juego al krillion...
+9/12/2026, 1:56 a. m. - Feli FEM: Me pone nervioso que me apure el tiempo no soporto la presión
+9/12/2026, 2:02 a. m. - Sasha: osea lo guarda
+9/12/2026, 2:02 a. m. - Sasha: ponele le suma a tu racha
+9/12/2026, 2:02 a. m. - Sasha: pero no lo pone en el detalle del dia
+9/12/2026, 2:02 a. m. - Sasha: xq ya no es ese dia
+9/12/2026, 2:02 a. m. - Sasha: debiera tener el horario de reseteo de cada juego si no, una paja
+9/12/2026, 2:02 a. m. - Sasha: jueguen de dia no a la madrugada
+9/12/2026, 2:03 a. m. - Froncisco FEM: Ups yo ta tengo el de hoy
+9/12/2026, 2:03 a. m. - Froncisco FEM: Igual es una garcha
+9/12/2026, 2:03 a. m. - Sasha: osea  mandalo
+9/12/2026, 2:03 a. m. - Froncisco FEM: Krillion #147 🦐
+250
+
+🫧🦑🦑🦑🐟🐟⬛
+9/12/2026, 2:03 a. m. - Sasha: y si te cuenta paa hiy!!!
+9/12/2026, 2:03 a. m. - Froncisco FEM: Es r emaloo
+9/12/2026, 2:04 a. m. - Froncisco FEM: :(((
+9/12/2026, 2:04 a. m. - Sasha: este se suma a tu racha (como de ayer? creo) y el puntaje es el de recien
+9/12/2026, 2:04 a. m. - Sasha: !detalle
+9/12/2026, 2:04 a. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 7
+🥇 1  🥈 1  🥉 0
+🎯 Matches: 0
+🔥 Racha: 2 día(s) (mejor: 2)
+⏳ Falta jugar hoy: Wordle, Pedantle, Krillion, Perceptle, Pedantango, 4x3, Size it Up, Boludle, Metazooa
+
+
+🗓️ Racha por juego: 
+-Wordle 1
+ -Pedantle 1
+ -Krillion 1
+ -Perceptle 1
+ -Pedantango 1
+ -Poople 1
+ -Mini Criptico 1
+
+🏆 Records: 
+ -Mini Criptico 0
+ -Poople 5
+ -Krillion 4
+ -Pedantango 25
+ -Pedantle 216
+ -Perceptle 91
+Por juego: Mini Criptico 1, Poople 1, Krillion 1, Pedantango 1, Pedantle 1, Perceptle 1, Wordle 1
+9/12/2026, 2:04 a. m. - Sasha: !detalle @⁨Froncisco FEM⁩
+9/12/2026, 2:04 a. m. - Leaderbordle: 👤 *Fran*
+Partidas: 4
+🥇 1  🥈 1  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Pedantle, Pedantango, 4x3, Size it Up, Poople, Boludle, Metazooa, Mini Criptico
+
+
+🗓️ Racha por juego: 
+-Wordle 1
+ -Krillion 1
+ -Perceptle 1
+
+🏆 Records: 
+ -Krillion 2
+ -Perceptle 90
+ -Wordle 6
+Por juego: Krillion 2, Perceptle 1, Wordle 1
+9/12/2026, 2:05 a. m. - Sasha: ah no, la racha tmb es de dia horario
+9/12/2026, 2:05 a. m. - Sasha: mhhh bueno lo voy a revisar
+9/12/2026, 2:05 a. m. - Froncisco FEM: No rntendi
+9/12/2026, 2:05 a. m. - Froncisco FEM: Pero lo que usted diga señor sasha
+9/12/2026, 2:05 a. m. - Sasha: nada tengo q revisarlo je
+9/12/2026, 2:06 a. m. - Sasha: tiene un par de cosas medio rotas xq lo hice en un rato hoy
+9/12/2026, 2:09 a. m. - Sasha: Krillion #147 🦐
+190
+
+🫧🦑🐟⬛🐟🐟🐟
+9/12/2026, 2:09 a. m. - Sasha: malardo
+9/12/2026, 2:25 a. m. - Ale FEM: Krillion #147 🦐
+140
+
+🫧🦑🫧⬛⬛⬛🦑
+9/12/2026, 2:25 a. m. - Leaderbordle: 🎯 ¡MATCH en Krillion! Sasha y Ale sacaron 1.
+9/12/2026, 2:25 a. m. - Ale FEM: Mequivoq jeje
+9/12/2026, 2:26 a. m. - Ale FEM: No me valió el volkswagen santana 👎👎👎
+9/12/2026, 3:14 a. m. - Froncisco FEM: AJAJJA
+9/12/2026, 7:10 a. m. - ‎mel Fisica FEM se unió con el enlace del grupo.
+9/12/2026, 10:09 a. m. - mel Fisica FEM: Krillion #147 🦐
+335
+
+🦑🦑🐟🫧🦑🐟🏮
+9/12/2026, 10:09 a. m. - mel Fisica FEM: holi como se manda aca
+9/12/2026, 10:10 a. m. - Froncisco FEM: FA
+9/12/2026, 10:10 a. m. - mel Fisica FEM: flojito
+9/12/2026, 10:10 a. m. - Froncisco FEM: Con que los mandes se guarda
+9/12/2026, 10:11 a. m. - mel Fisica FEM: estuvo difícil el de hoy
+9/12/2026, 10:11 a. m. - Froncisco FEM: !detalle @⁨mel Fisica FEM⁩
+9/12/2026, 10:11 a. m. - Leaderbordle: 👤 *meli*
+Partidas: 1
+🥇 0  🥈 0  🥉 1
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Wordle, Pedantle, Perceptle, Pedantango, 4x3, Size it Up, Poople, Boludle, Metazooa, Mini Criptico
+
+
+🗓️ Racha por juego: 
+-Krillion 1
+
+🏆 Records: 
+ -Krillion 3
+Por juego: Krillion 1
+9/12/2026, 10:11 a. m. - mel Fisica FEM: wow
+9/12/2026, 10:11 a. m. - mel Fisica FEM: que es boludle <Se editó este mensaje.>
+9/12/2026, 10:12 a. m. - Froncisco FEM: No se pero que chistoso
+9/12/2026, 10:13 a. m. - Sasha: es wordle pero con cosas argentinas
+9/12/2026, 10:13 a. m. - mel Fisica FEM: Wordle 1,999 3/6
+
+⬛🟩⬛🟨⬛
+⬛⬛🟨⬛🟩
+🟩🟩🟩🟩🟩
+9/12/2026, 10:18 a. m. - Froncisco FEM: Nah sos muy buena
+9/12/2026, 10:21 a. m. - mel Fisica FEM: tkm
+9/12/2026, 10:21 a. m. - mel Fisica FEM: el de wikipdia es re dificil
+9/12/2026, 10:23 a. m. - Sasha: manden sus resuktados de hoy de vuelta
+9/12/2026, 10:23 a. m. - Sasha: estaba leyendo mal los resulados
+9/12/2026, 10:23 a. m. - Sasha: Perceptle #144 - A (91)
+🔢 92  🎯 69  📐 99  🥁 93  ✂️ 100
+9/12/2026, 10:24 a. m. - Sasha: Krillion #147 🦐
+190
+
+🫧🦑🐟⬛🐟🐟🐟
+9/12/2026, 10:24 a. m. - Sasha: !detalle
+9/12/2026, 10:24 a. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 2
+🥇 0  🥈 0  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Wordle, Pedantle, Pedantango, 4x3, Size it Up, Poople, Boludle, Metazooa, Clues by Sam, Mini Criptico
+
+
+🗓️ Racha por juego: 
+-Krillion 1
+ -Perceptle 1
+
+🏆 Records: 
+ -Krillion 190
+ -Perceptle 91
+Por juego: Krillion 1, Perceptle 1
+9/12/2026, 10:24 a. m. - Sasha: agora seeeem
+9/12/2026, 10:24 a. m. - mel Fisica FEM: Krillion #147 🦐
+335
+
+🦑🦑🐟🫧🦑🐟🏮
+9/12/2026, 10:24 a. m. - mel Fisica FEM: !detalle
+9/12/2026, 10:24 a. m. - Leaderbordle: 👤 *meli*
+Partidas: 1
+🥇 0  🥈 1  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Wordle, Pedantle, Perceptle, Pedantango, 4x3, Size it Up, Poople, Boludle, Metazooa, Clues by Sam, Mini Criptico
+
+
+🗓️ Racha por juego: 
+-Krillion 1
+
+🏆 Records: 
+ -Krillion 335
+Por juego: Krillion 1
+9/12/2026, 10:25 a. m. - mel Fisica FEM: Wordle 1,999 3/6
+
+⬛🟩⬛🟨⬛
+⬛⬛🟨⬛🟩
+🟩🟩🟩🟩🟩
+9/12/2026, 10:28 a. m. - Froncisco FEM: Krillion #146 🦐
+395
+
+🫧🦑🦑🦑🏮🦑🦑
+9/12/2026, 10:28 a. m. - Froncisco FEM: Perceptle #144 - A (90)
+🔢 85  🎯 92  📐 99  🥁 79  ✂️ 94
+https://perceptle.com
+9/12/2026, 10:28 a. m. - Froncisco FEM: Wordle 1,999 6/6
+
+⬛⬛⬛⬛🟨
+⬛⬛⬛⬛⬛
+⬛🟨🟨🟨⬛
+🟨⬛🟩🟩⬛
+⬛⬛🟨⬛🟩
+🟩🟩🟩🟩🟩
+9/12/2026, 10:32 a. m. - Froncisco FEM: A ver
+9/12/2026, 10:32 a. m. - Froncisco FEM: !detalle
+9/12/2026, 10:32 a. m. - Leaderbordle: 👤 *Fran*
+Partidas: 3
+🥇 0  🥈 2  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Pedantle, Pedantango, 4x3, Size it Up, Poople, Boludle, Metazooa, Clues by Sam, Mini Criptico
+
+
+🗓️ Racha por juego: 
+-Wordle 1
+ -Krillion 1
+ -Perceptle 1
+
+🏆 Records: 
+ -Krillion 395
+ -Perceptle 90
+ -Wordle 6
+Por juego: Krillion 1, Perceptle 1, Wordle 1
+9/12/2026, 10:35 a. m. - Sasha: !resume
+9/12/2026, 10:35 a. m. - Sasha: !resumen
+9/12/2026, 10:35 a. m. - Leaderbordle: 📊 Resumen de hoy (2026-12-09)
+
+*Wordle* #1999
+🥇 meli: 3
+🥈 Fran: 6
+
+*Krillion* #147
+🥇 Sasha: 190
+🥈 meli: 335
+🥉 Fran: 395
+
+*Perceptle* #144
+🥇 Sasha: 91
+🥈 Fran: 90
+9/12/2026, 10:36 a. m. - Sasha: uh el de krillion esta al revez
+9/12/2026, 10:40 a. m. - Sasha: !detalle
+9/12/2026, 10:40 a. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 2
+🥇 1  🥈 1  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Wordle, Pedantle, Pedantango, 4x3, Size it Up, Poople, Boludle, Metazooa, Clues by Sam
+
+
+🗓️ Racha por juego: 
+-Krillion 1
+ -Perceptle 1
+
+🏆 Records: 
+ -Krillion 190
+ -Perceptle 91
+Por juego: Krillion 1, Perceptle 1
+9/12/2026, 10:40 a. m. - Sasha: !resumen
+9/12/2026, 10:40 a. m. - Leaderbordle: 📊 Resumen de hoy (2026-12-09)
+
+*Wordle* #1999
+🥇 meli: 3
+🥈 Fran: 6
+
+*Krillion* #146
+🥇 Fran: 395
+🥈 meli: 335
+🥉 Sasha: 190
+
+*Perceptle* #144
+🥇 Sasha: 91
+🥈 Fran: 90
+9/12/2026, 10:47 a. m. - Froncisco FEM: 🐙 Animal #1227 🪳
+I figured it out in 19 guesses!
+🟨🟨🟩🟩🟩🟩🟩🟨🟩🟩🟩🟩🟩🟨🟩🟩🟩🟩🟩
+🔥 1 | Avg. Guesses: 19
+    
+https://metazooa.com
+#metazooa
+9/12/2026, 10:47 a. m. - Leaderbordle: ⚠️ Hay algun error en el mensaje y no puedo leer el resultado de tu Metazooa de hoy. Revisa el mensaje (que aparezca tal cual lo pega el juego) y reintentalo
+9/12/2026, 10:47 a. m. - ‎DAIeron Maozzei se unió con el enlace del grupo.
+9/12/2026, 10:47 a. m. - Froncisco FEM: Bua me odiaba
+9/12/2026, 10:48 a. m. - Froncisco FEM: Jueguense metazooa ta bueno
+9/12/2026, 10:48 a. m. - Sasha: sacale los emojis?
+9/12/2026, 10:48 a. m. - Froncisco FEM: Animal #1227 🪳
+I figured it out in 19 guesses!
+🟨🟨🟩🟩🟩🟩🟩🟨🟩🟩🟩🟩🟩🟨🟩🟩🟩🟩🟩
+🔥 1 | Avg. Guesses: 19
+    
+https://metazooa.com
+#metazooa
+9/12/2026, 10:48 a. m. - Leaderbordle: ⚠️ Hay algun error en el mensaje y no puedo leer el resultado de tu Metazooa de hoy. Revisa el mensaje (que aparezca tal cual lo pega el juego) y reintentalo
+9/12/2026, 10:49 a. m. - Froncisco FEM: 🐕‍🦺 Animal #1227 🕊️
+I figured it out in 19 guesses!
+🟨🟨🟩🟩🟩🟩🟩🟨🟩🟩🟩🟩🟩🟨🟩🟩🟩🟩🟩
+🔥 1 | Avg. Guesses: 19
+    
+https://metazooa.com
+#metazooa
+9/12/2026, 10:49 a. m. - Leaderbordle: ⚠️ Hay algun error en el mensaje y no puedo leer el resultado de tu Metazooa de hoy. Revisa el mensaje (que aparezca tal cual lo pega el juego) y reintentalo
+9/12/2026, 10:49 a. m. - Froncisco FEM: No bueno
+9/12/2026, 10:49 a. m. - Sasha: bueno no, te odia
+9/12/2026, 10:49 a. m. - Froncisco FEM: No quiere.que juguemos al metazooa
+9/12/2026, 10:49 a. m. - Froncisco FEM: Gran juego
+9/12/2026, 10:49 a. m. - Froncisco FEM: Me rompio el ocote hoy
+9/12/2026, 10:53 a. m. - Sasha: proba
+9/12/2026, 10:53 a. m. - Froncisco FEM: 🐕‍🦺 Animal #1227 🕊️
+I figured it out in 19 guesses!
+🟨🟨🟩🟩🟩🟩🟩🟨🟩🟩🟩🟩🟩🟨🟩🟩🟩🟩🟩
+🔥 1 | Avg. Guesses: 19
+    
+https://metazooa.com
+#metazooa
+9/12/2026, 10:53 a. m. - Sasha: ahora
+9/12/2026, 10:53 a. m. - Froncisco FEM: Gos
+9/12/2026, 10:53 a. m. - Froncisco FEM: !detalle
+9/12/2026, 10:53 a. m. - Leaderbordle: 👤 *Fran*
+Partidas: 4
+🥇 0  🥈 2  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Pedantle, Pedantango, 4x3, Size it Up, Poople, Boludle, Clues by Sam
+
+
+🗓️ Racha por juego: 
+-Wordle 1
+ -Krillion 1
+ -Perceptle 1
+ -Metazooa 1
+
+🏆 Records: 
+ -Metazooa 19
+ -Krillion 395
+ -Perceptle 90
+ -Wordle 6
+Por juego: Metazooa 1, Krillion 1, Perceptle 1, Wordle 1
+9/12/2026, 10:54 a. m. - Froncisco FEM: Me mata que vivo al limite
+9/12/2026, 11:30 a. m. - DAIeron Maozzei: I found #pedantle #1665 in 249 guesses!
+🟩🟩🟩🟩🟩🟩🟩🟩🟧🟧🟧🟧🟧🟧🟧🟧🟥🟥🟥🟥
+https://pedantle.certitudes.org/
+9/12/2026, 11:31 a. m. - DAIeron Maozzei: pedantango #45 · lo saqué en 1 intento
+🟩🟩🟧🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥
+https://pedantango.compil.ar
+9/12/2026, 11:31 a. m. - DAIeron Maozzei: Este estaba sencillo
+9/12/2026, 11:42 a. m. - DAIeron Maozzei: I solved the daily #CluesBySam, Dec 9th 2026 (Medium), in less than 10 minutes
+🟩🟩🟩🟩
+🟩🟩🟩🟩
+🟩🟩🟩🟨
+🟩🟩🟩🟩
+🟩🟩🟩🟩
+https://cluesbysam.com
+9/12/2026, 11:42 a. m. - Leaderbordle: ⚠️ Parece un resultado pero no conozco ese juego. Con !listdles ves los que conozco. Pingea a Sasha si queres que agreguemos uno.
+9/12/2026, 1:17 p. m. - mel Fisica FEM: Poople #482 7/5
+⬜⬜⬜⬜
+⬜⬜⬜⬜
+🟫⬜⬜⬜
+🟫⬜⬜⬜
+🟫🟫⬜⬜
+🟫🟫⬜⬜
+🟫🟫⬜🟫
+🟫🟫🟫🟫
+
+https://poople.io/
+9/12/2026, 1:17 p. m. - Leaderbordle: ⚠️ Hay algun error en el mensaje y no puedo leer el resultado de tu Poople de hoy. Revisa el mensaje (que aparezca tal cual lo pega el juego) y reintentalo
+9/12/2026, 1:26 p. m. - Froncisco FEM: Me enoje y lo deje
+9/12/2026, 1:29 p. m. - Sasha: Poople #481 5/5
+⬜⬜⬜⬜
+⬜⬜🟫⬜
+⬜⬜🟫🟫
+⬜⬜🟫🟫
+⬜🟫🟫🟫
+🟫🟫🟫🟫
+
+https://poople.io/
+9/12/2026, 1:29 p. m. - Leaderbordle: ⚠️ Hay algun error en el mensaje y no puedo leer el resultado de tu Poople de hoy. Revisa el mensaje (que aparezca tal cual lo pega el juego) y reintentalo
+9/12/2026, 1:29 p. m. - Sasha: ey antws lo tomaba
+9/12/2026, 1:29 p. m. - Sasha: <Multimedia omitido>
+9/12/2026, 1:29 p. m. - Froncisco FEM: Poop
+9/12/2026, 1:29 p. m. - DAIeron Maozzei: !help
+9/12/2026, 1:29 p. m. - DAIeron Maozzei: !detaile
+9/12/2026, 1:30 p. m. - DAIeron Maozzei: !detalle
+9/12/2026, 1:30 p. m. - Leaderbordle: 👤 *Daeron*
+Partidas: 2
+🥇 0  🥈 0  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Wordle, Krillion, Perceptle, 4x3, Size it Up, Poople, Boludle, Metazooa, Clues by Sam
+
+
+🗓️ Racha por juego: 
+-Pedantle 1
+ -Pedantango 1
+
+🏆 Records: 
+ -Pedantango 1
+ -Pedantle 249
+Por juego: Pedantango 1, Pedantle 1
+9/12/2026, 1:30 p. m. - DAIeron Maozzei: No me tomo el clues by sam
+9/12/2026, 1:31 p. m. - Froncisco FEM: Poople #482 7/5
+⬜⬜⬜⬜
+⬜⬜⬜⬜
+⬜⬜⬜⬜
+⬜⬜⬜🟫
+🟫⬜⬜🟫
+🟫⬜⬜🟫
+🟫🟫⬜🟫
+🟫🟫🟫🟫
+
+https://poople.io/
+
+Soy muy boludo e hice un movimiento mal
+9/12/2026, 1:31 p. m. - Leaderbordle: ⚠️ Hay algun error en el mensaje y no puedo leer el resultado de tu Poople de hoy. Revisa el mensaje (que aparezca tal cual lo pega el juego) y reintentalo
+9/12/2026, 1:34 p. m. - DAIeron Maozzei: Poople #482 5/5
+⬜⬜⬜⬜
+⬜⬜⬜⬜
+⬜🟫⬜⬜
+🟫🟫⬜⬜
+🟫🟫⬜🟫
+🟫🟫🟫🟫
+
+https://poople.io/
+9/12/2026, 1:34 p. m. - Leaderbordle: ⚠️ Hay algun error en el mensaje y no puedo leer el resultado de tu Poople de hoy. Revisa el mensaje (que aparezca tal cual lo pega el juego) y reintentalo
+9/12/2026, 1:35 p. m. - mel Fisica FEM: !detalle
+9/12/2026, 1:35 p. m. - Leaderbordle: 👤 *meli*
+Partidas: 2
+🥇 2  🥈 0  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Pedantle, Perceptle, Pedantango, 4x3, Size it Up, Poople, Boludle, Metazooa, Clues by Sam
+
+
+🗓️ Racha por juego: 
+-Wordle 1
+ -Krillion 1
+
+🏆 Records: 
+ -Krillion 335
+ -Wordle 3
+Por juego: Krillion 1, Wordle 1
+9/12/2026, 1:36 p. m. - Sasha: ok ya arreglo esos dos
+9/12/2026, 1:42 p. m. - Ale FEM: Krillion ∞ #1 🦐
+225
+
+🐟⬛🫧🏮🐟🫧🦑
+9/12/2026, 1:42 p. m. - Leaderbordle: ⚠️ Hay algun error en el mensaje y no puedo leer el resultado de tu Krillion de hoy. Revisa el mensaje (que aparezca tal cual lo pega el juego) y reintentalo
+9/12/2026, 1:42 p. m. - Ale FEM: 😭
+9/12/2026, 1:42 p. m. - Froncisco FEM: Es poruqe es el infinito
+9/12/2026, 1:42 p. m. - Sasha: Poople #481 5/5
+⬜⬜⬜⬜
+⬜⬜🟫⬜
+⬜⬜🟫🟫
+⬜⬜🟫🟫
+⬜🟫🟫🟫
+🟫🟫🟫🟫
+
+https://poople.io/
+9/12/2026, 1:43 p. m. - Sasha: !detalle
+9/12/2026, 1:43 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 3
+🥇 1  🥈 1  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Wordle, Pedantle, Pedantango, 4x3, Size it Up, Boludle, Metazooa, Clues by Sam
+
+
+🗓️ Racha por juego: 
+-Krillion 1
+ -Perceptle 1
+ -Poople 1
+
+🏆 Records: 
+ -Poople 5
+ -Krillion 190
+ -Perceptle 91
+Por juego: Poople 1, Krillion 1, Perceptle 1
+9/12/2026, 1:43 p. m. - Sasha: ahi va
+9/12/2026, 1:43 p. m. - Froncisco FEM: Poople #482 7/5
+⬜⬜⬜⬜
+⬜⬜⬜⬜
+⬜⬜⬜⬜
+⬜⬜⬜🟫
+🟫⬜⬜🟫
+🟫⬜⬜🟫
+🟫🟫⬜🟫
+🟫🟫🟫🟫
+
+https://poople.io/
+
+Soy muy boludo e hice un movimiento mal
+9/12/2026, 1:44 p. m. - Froncisco FEM: Como chota hiciste
+9/12/2026, 1:44 p. m. - Sasha: si a krillion le borras el infinito te lo toma
+9/12/2026, 1:44 p. m. - Froncisco FEM: Dice
+
+Dioe???
+9/12/2026, 1:44 p. m. - Sasha: hoy a la noche reviso todos gracias beta testers
+9/12/2026, 1:44 p. m. - Sasha: necesitaba mensajes de resuleto para poder testear bien
+9/12/2026, 1:44 p. m. - Froncisco FEM: Amo ser tu beta tester
+9/12/2026, 1:45 p. m. - Sasha: siendo muy bueno
+9/12/2026, 1:45 p. m. - Sasha: @⁨DAIeron Maozzei⁩ reenvía tu poople y clues by sam
+9/12/2026, 1:46 p. m. - DAIeron Maozzei: Poople #482 5/5
+⬜⬜⬜⬜
+⬜⬜⬜⬜
+⬜🟫⬜⬜
+🟫🟫⬜⬜
+🟫🟫⬜🟫
+🟫🟫🟫🟫
+
+https://poople.io/
+9/12/2026, 1:46 p. m. - DAIeron Maozzei: I solved the daily #CluesBySam, Dec 9th 2026 (Medium), in less than 10 minutes
+🟩🟩🟩🟩
+🟩🟩🟩🟩
+🟩🟩🟩🟨
+🟩🟩🟩🟩
+🟩🟩🟩🟩
+https://cluesbysam.com
+9/12/2026, 1:46 p. m. - Leaderbordle: ⚠️ Parece un resultado pero no conozco ese juego. Con !listdles ves los que conozco. Pingea a Sasha si queres que agreguemos uno.
+9/12/2026, 1:46 p. m. - DAIeron Maozzei: <Multimedia omitido>
+9/12/2026, 1:46 p. m. - DAIeron Maozzei: Omega tester
+9/12/2026, 1:46 p. m. - DAIeron Maozzei: Omeguita femboy
+9/12/2026, 1:47 p. m. - Sasha: no bueno hacete orteat bot de mierda para que te enseño
+9/12/2026, 1:47 p. m. - Sasha: <Multimedia omitido>
+9/12/2026, 1:52 p. m. - Sasha: #CluesBySam, Dec 9th 2026 (Medium), in 04:44
+🟩🟩🟩🟩
+🟩🟩🟩🟩
+🟩🟩🟩🟩
+🟩🟩🟨🟩
+🟩🟩🟩🟩
+https://cluesbysam.com
+9/12/2026, 1:52 p. m. - Leaderbordle: ⚠️ Parece un resultado pero no conozco ese juego. Con !listdles ves los que conozco. Pingea a Sasha si queres que agreguemos uno.
+9/12/2026, 1:52 p. m. - Sasha: I solved the daily #CluesBySam, Dec 9th 2026 (Medium), in 04:44
+🟩🟩🟩🟩
+🟩🟩🟩🟩
+🟩🟩🟩🟩
+🟩🟩🟨🟩
+🟩🟩🟩🟩
+https://cluesbysam.com
+9/12/2026, 1:52 p. m. - Leaderbordle: ⚠️ Parece un resultado pero no conozco ese juego. Con !listdles ves los que conozco. Pingea a Sasha si queres que agreguemos uno.
+9/12/2026, 1:52 p. m. - Sasha: puto puto gay
+9/12/2026, 1:55 p. m. - mel Fisica FEM: eeehh..
+9/12/2026, 1:55 p. m. - mel Fisica FEM: protocolo
+9/12/2026, 2:07 p. m. - Se añadió a paula.
+9/12/2026, 2:07 p. m. - ‎paula se unió con el enlace del grupo.
+9/12/2026, 2:07 p. m. - paula: Krillion #147 🦐
+445
+
+🫧🦑🏮🦑🏮🦑🏮
+9/12/2026, 2:09 p. m. - Froncisco FEM: Nah bueno insane
+9/12/2026, 2:16 p. m. - Ale FEM: How???
+9/12/2026, 2:12 p. m. - ‎brunito se unió con el enlace del grupo.
+9/12/2026, 2:16 p. m. - Ale FEM: Era re dificil el de hoy
+9/12/2026, 2:18 p. m. - mel Fisica FEM: 🐦‍⬛ Animal #1227 🐜
+I was stumped by today's game!
+🟩🟧🟩🟥🟧🟨🟨🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟧🟩🟨
+🔥 0 | Avg. Guesses: 0
+    
+https://metazooa.com
+#metazooa
+9/12/2026, 2:18 p. m. - Leaderbordle: ⚠️ Hay algun error en el mensaje y no puedo leer el resultado de tu Metazooa de hoy. Revisa el mensaje (que aparezca tal cual lo pega el juego) y reintentalo
+9/12/2026, 2:18 p. m. - mel Fisica FEM: ahi va
+9/12/2026, 2:19 p. m. - Ale FEM: Perceptle #145 - C (64)
+🔢 1  🎯 94  📐 67  🥁 91  ✂️ 65
+https://perceptle.com
+9/12/2026, 2:35 p. m. - Ale FEM: En visto me dejó el bot
+9/12/2026, 2:24 p. m. - ‎Marcelo Pedraza FEM se unió con el enlace del grupo.
+9/12/2026, 2:36 p. m. - Froncisco FEM: Te re odia amiga
+9/12/2026, 2:36 p. m. - Froncisco FEM: el de metazoa hoy era dificisilimo
+9/12/2026, 2:38 p. m. - Froncisco FEM: Perceptle #145 - C (65)
+🔢 73  🎯 94  📐 63  🥁 15  ✂️ 81
+https://perceptle.com
+9/12/2026, 2:38 p. m. - Froncisco FEM: Flojo flojelli
+9/12/2026, 2:41 p. m. - ‎Marcelo Pedraza FEM abandonaron el grupo.
+9/12/2026, 2:43 p. m. - mel Fisica FEM: Perceptle #145 - B (77)
+🔢 77  🎯 99  📐 74  🥁 56  ✂️ 81
+https://perceptle.com
+9/12/2026, 2:43 p. m. - mel Fisica FEM: same
+9/12/2026, 4:35 p. m. - Sasha: entro y domo
+9/12/2026, 4:39 p. m. - brunito: que es metazoa
+9/12/2026, 4:41 p. m. - Froncisco FEM: Es uno donde tenes que adivinar el animal basado en donde esta ubicado taxonomicamente
+9/12/2026, 4:41 p. m. - Froncisco FEM: O sea tiras perro y rl juego te dice es carnivoro pero felidae no canidae y esas cosas
+9/12/2026, 4:41 p. m. - Froncisco FEM: Muy bueno para aprender un poco de clasificaciones(?)
+9/12/2026, 5:21 p. m. - brunito: Krillion #147 🦐
+350
+
+🏮⬛🏮🫧🏮⬛🏮
+
+Les di ventaja no contestando 3
+9/12/2026, 5:23 p. m. - Ale FEM: Q hijodefruta
+9/12/2026, 5:23 p. m. - Froncisco FEM: Que simetrico
+9/12/2026, 7:29 p. m. - Sasha: I solved the daily #CluesBySam, Dec 9th 2026 (Medium), in 04:44
+🟩🟩🟩🟩
+🟩🟩🟩🟩
+🟩🟩🟩🟩
+🟩🟩🟨🟩
+🟩🟩🟩🟩
+https://cluesbysam.com
+9/12/2026, 7:29 p. m. - Sasha: !detalle
+9/12/2026, 7:29 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 4
+🥇 2  🥈 0  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Wordle, Pedantle, Pedantango, 4x3, Size it Up, Boludle, Metazooa
+
+
+🗓️ Racha por juego: 
+-Krillion 1
+ -Perceptle 1
+ -Poople 1
+ -Clues by Sam 1
+
+🏆 Records: 
+ -Poople 5
+ -Clues by Sam 04:44
+ -Krillion 190
+ -Perceptle 91
+Por juego: Poople 1, Clues by Sam 1, Krillion 1, Perceptle 1
+9/12/2026, 7:29 p. m. - Sasha: ya funcionan clues by sam y metazooa!
+9/12/2026, 7:29 p. m. - Sasha: pueden reenviar los msj je
+9/12/2026, 7:30 p. m. - Froncisco FEM: god
+9/12/2026, 7:31 p. m. - Sasha: froon renvia ti metazoa
+9/12/2026, 7:31 p. m. - Sasha: q quierl ver q ande hien
+9/12/2026, 7:31 p. m. - Sasha: porfi
+9/12/2026, 7:32 p. m. - Froncisco FEM: 🐕‍🦺 Animal #1227 🕊️
+I figured it out in 19 guesses!
+🟨🟨🟩🟩🟩🟩🟩🟨🟩🟩🟩🟩🟩🟨🟩🟩🟩🟩🟩
+🔥 1 | Avg. Guesses: 19
+    
+https://metazooa.com
+#metazooa
+9/12/2026, 7:32 p. m. - Leaderbordle: ⚠️ Ya tenía cargado tu Metazooa #1227, no lo pisé.
+9/12/2026, 7:32 p. m. - Froncisco FEM: <Multimedia omitido>
+9/12/2026, 7:36 p. m. - Sasha: lol? bueno lo reconoció creo
+9/12/2026, 7:36 p. m. - Sasha: 🐦‍⬛ Animal #1227 🐜
+I was stumped by today's game!
+🟩🟧🟩🟥🟧🟨🟨🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟧🟩🟨
+🔥 0 | Avg. Guesses: 0
+    
+https://metazooa.com
+#metazooa
+9/12/2026, 7:36 p. m. - Sasha: !detalle
+9/12/2026, 7:36 p. m. - Leaderbordle: 👤 *Sasha*
+Partidas: 5
+🥇 2  🥈 0  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Wordle, Pedantle, Pedantango, 4x3, Size it Up, Boludle
+
+
+🗓️ Racha por juego: 
+-Krillion 1
+ -Perceptle 1
+ -Poople 1
+ -Clues by Sam 1
+ -Metazooa 1
+
+🏆 Records: 
+ -Poople 5
+ -Clues by Sam 04:44
+ -Krillion 190
+ -Perceptle 91
+Por juego: Metazooa 1, Poople 1, Clues by Sam 1, Krillion 1, Perceptle 1
+9/12/2026, 7:36 p. m. - Sasha: god
+9/12/2026, 11:43 p. m. - paula: lloro con que te diga que falta jugar
+9/12/2026, 11:43 p. m. - paula: los de dialed de color y tono están buenos pero le pusieron mucha propaganda
+9/12/2026, 11:43 p. m. - paula: !detalle
+9/12/2026, 11:43 p. m. - Leaderbordle: 👤 *paula*
+Partidas: 1
+🥇 0  🥈 0  🥉 0
+🎯 Matches: 0
+🔥 Racha: 1 día(s) (mejor: 1)
+⏳ Falta jugar hoy: Wordle, Pedantle, Perceptle, Pedantango, 4x3, Size it Up, Poople, Boludle, Clues by Sam, Metazooa
+
+
+🗓️ Racha por juego: 
+-Krillion 1
+
+🏆 Records: 
+ -Krillion 445
+Por juego: Krillion 1
+9/12/2026, 11:44 p. m. - paula: venga el wordle
+9/12/2026, 11:47 p. m. - paula: Wordle Español #1999 — 4/6
+
+🟨⬜🟩⬜⬜
+🟨🟨🟨⬜⬜
+🟨🟩🟩⬜🟩
+🟩🟩🟩🟩🟩
+
+https://wordle.global/p/n3vS6kZTYNY
+9/12/2026, 11:47 p. m. - Leaderbordle: ⚠️ Hay algun error en el mensaje y no puedo leer el resultado de tu Wordle de hoy. Revisa el mensaje (que aparezca tal cual lo pega el juego) y reintentalo
+9/12/2026, 11:48 p. m. - paula: Wordle Español #1999 — 4/6
+
+🟨⬜🟩⬜⬜
+🟨🟨🟨⬜⬜
+🟨🟩🟩⬜🟩
+🟩🟩🟩🟩🟩
+9/12/2026, 11:48 p. m. - Leaderbordle: ⚠️ Hay algun error en el mensaje y no puedo leer el resultado de tu Wordle de hoy. Revisa el mensaje (que aparezca tal cual lo pega el juego) y reintentalo
+9/12/2026, 11:48 p. m. - paula: :(
+9/12/2026, 11:55 p. m. - DAIeron Maozzei: Krillion #147 🦐
+585
+
+🏮🌟🏮🏮🏮🦑🏮
+10/12/2026, 12:09 a. m. - Sasha: borrale el español
+10/12/2026, 12:09 a. m. - Sasha: !resumen
+10/12/2026, 12:09 a. m. - Leaderbordle: Todavía no hay resultados hoy 🙈
+10/12/2026, 12:09 a. m. - Sasha: clsro q pete
+10/12/2026, 12:09 a. m. - Sasha: era ante de las 12
+10/12/2026, 12:13 a. m. - Sasha: !ayuda
+10/12/2026, 12:13 a. m. - Sasha: !listdle
+10/12/2026, 12:19 a. m. - Ale FEM: !listdle
+10/12/2026, 12:19 a. m. - Ale FEM: Se mimio el bot
+10/12/2026, 12:19 a. m. - Ale FEM: <Multimedia omitido>
+10/12/2026, 1:11 a. m. - Sasha: !ayuda
+10/12/2026, 1:23 a. m. - Sasha: !resumen ayer
+10/12/2026, 1:24 a. m. - Leaderbordle: 📊 Resumen de hoy (2026-12-09)
+
+*Wordle* #1999
+🥇 meli: 3
+🥈 Fran: 6
+
+*Pedantle* #1665
+▫️ Daeron: 249
+
+*Krillion* #147
+🥇 Sasha: 190
+🥈 meli: 335
+🥉 buno 🤍❤️🤍: 350
+▫️ Fran: 395
+▫️ paula: 445
+▫️ Daeron: 585
+
+*Perceptle* #144
+🥇 Sasha: 91
+🥈 Fran: 90
+🥉 meli: 77
+▫️ Fran: 65
+▫️ Ale: 64
+
+*Pedantango* #45
+▫️ Daeron: 1
+
+*Poople* #482
+🥇 Daeron: 5
+🥇 Sasha: 5
+🥈 Fran: 7
+
+*Clues by Sam* #Dec 9th 2026 (Medium)
+▫️ Sasha: 04:44
+
+*Metazooa* #1227
+🥇 Fran: 19
+▫️ Sasha: X
+10/12/2026, 1:27 a. m. - Sasha: ok creo q estoy para sacar la version 0.1: 
+- Los juegos enviados hasta las 2 am (que reinicia el krillion) se cuentan como del dia anterior
+- a las 23:58 el bot va a enviar  el resumen diario, y tambien podemos consultar el del dia anterior 
+- arregle varios errores en detección de juegos, ya les deberia tonar el krillion infinito y el wordle en español. Faltan sumar varios
+10/12/2026, 1:42 a. m. - Sasha: !resumen ayer
+10/12/2026, 1:42 a. m. - Sasha: !resumen
+10/12/2026, 1:45 a. m. - Sasha: !resumen
+10/12/2026, 1:47 a. m. - Leaderbordle: No hay resultados del 2026-12-08 🙈
+10/12/2026, 1:47 a. m. - Leaderbordle: 📊 Resumen de hoy (2026-12-09)
+
+*Wordle* #1999
+🥇 meli: 3
+🥈 Fran: 6
+
+*Pedantle* #1665
+▫️ Daeron: 249
+
+*Krillion* #147
+🥇 Daeron: 585
+🥈 paula: 445
+🥉 Fran: 395
+▫️ buno 🤍❤️🤍: 350
+▫️ meli: 335
+▫️ Sasha: 190
+
+*Perceptle* #144
+🥇 Sasha: 91
+🥈 Fran: 90
+🥉 meli: 77
+▫️ Fran: 65
+▫️ Ale: 64
+
+*Pedantango* #45
+▫️ Daeron: 1
+
+*Poople* #482
+🥇 Daeron: 5
+🥇 Sasha: 5
+🥈 Fran: 7
+
+*Clues by Sam* #Dec 9th 2026 (Medium)
+▫️ Sasha: 04:44
+
+*Metazooa* #1227
+🥇 Fran: 19
+▫️ Sasha: X
+10/12/2026, 1:47 a. m. - Leaderbordle: 📊 Resumen de hoy (2026-12-09)
+
+*Wordle* #1999
+🥇 meli: 3
+🥈 Fran: 6
+
+*Pedantle* #1665
+▫️ Daeron: 249
+
+*Krillion* #147
+🥇 Daeron: 585
+🥈 paula: 445
+🥉 Fran: 395
+▫️ buno 🤍❤️🤍: 350
+▫️ meli: 335
+▫️ Sasha: 190
+
+*Perceptle* #144
+🥇 Sasha: 91
+🥈 Fran: 90
+🥉 meli: 77
+▫️ Fran: 65
+▫️ Ale: 64
+
+*Pedantango* #45
+▫️ Daeron: 1
+
+*Poople* #482
+🥇 Daeron: 5
+🥇 Sasha: 5
+🥈 Fran: 7
+
+*Clues by Sam* #Dec 9th 2026 (Medium)
+▫️ Sasha: 04:44
+
+*Metazooa* #1227
+🥇 Fran: 19
+▫️ Sasha: X
+10/12/2026, 11:06 a. m. - mel Fisica FEM: Krillion #148 🦐
+490
+
+🏮🏮🦑🐟🏮🦑🏮
+10/12/2026, 11:09 a. m. - paula: FA
+10/12/2026, 11:15 a. m. - Sasha: Wordle 2,000 5/6
+
+🟨⬛⬛⬛⬛
+🟨⬛⬛🟨⬛
+⬛🟩⬛⬛🟩
+⬛🟩🟩🟩🟩
+🟩🟩🟩🟩🟩
+10/12/2026, 11:19 a. m. - Sasha: Poople #483 12/6
+⬜⬜⬜⬜
+⬜⬜⬜⬜
+⬜🟫⬜⬜
+⬜🟫⬜⬜
+⬜🟫⬜⬜
+⬜🟫⬜⬜
+⬜🟫🟫⬜
+⬜🟫🟫⬜
+⬜🟫🟫⬜
+⬜🟫🟫⬜
+⬜🟫🟫⬜
+🟫🟫🟫⬜
+🟫🟫🟫🟫
+
+https://poople.io/
+10/12/2026, 11:19 a. m. - Sasha: costo una banda
+10/12/2026, 11:45 a. m. - DAIeron Maozzei: I found #pedantle #1666 in 119 guesses!
+🟩🟩🟩🟩🟩🟩🟧🟧🟧🟧🟧🟥🟥🟥🟥🟥🟥🟥🟥🟥
+https://pedantle.certitudes.org/
+10/12/2026, 11:45 a. m. - DAIeron Maozzei: Son hitler
+10/12/2026, 11:48 a. m. - DAIeron Maozzei: Poople #483 6/6
+⬜⬜⬜⬜
+⬜⬜⬜⬜
+⬜🟫⬜⬜
+⬜🟫🟫⬜
+⬜🟫🟫⬜
+⬜🟫🟫🟫
+🟫🟫🟫🟫
+
+https://poople.io/
+10/12/2026, 11:57 a. m. - DAIeron Maozzei: Wordle 2,000 5/6
+
+🟨⬛🟨⬛🟨
+⬛⬛⬛🟨⬛
+🟨🟩⬛🟨⬛
+⬛🟩🟨🟩⬛
+🟩🟩🟩🟩🟩
+10/12/2026, 12:00 p. m. - mel Fisica FEM: Poople #483 6/6
+⬜⬜⬜⬜
+⬜⬜⬜⬜
+⬜🟫⬜⬜
+⬜🟫🟫⬜
+⬜🟫🟫⬜
+⬜🟫🟫🟫
+🟫🟫🟫🟫
+
+https://poople.io/
+10/12/2026, 12:02 p. m. - mel Fisica FEM: Wordle 2,000 4/6
+
+🟨⬛⬛⬛⬛
+⬛⬛⬛🟨⬛
+⬛🟩🟨⬛🟩
+🟩🟩🟩🟩🟩
+10/12/2026, 12:03 p. m. - mel Fisica FEM: odio este juego
+10/12/2026, 12:17 p. m. - DAIeron Maozzei: pedantango #46 · lo saqué en 76 intentos
+🟩🟩🟩🟩🟩🟩🟩🟩🟩🟧🟧🟧🟧🟧🟧🟧🟧🟥🟥🟥
+https://pedantango.compil.ar
+10/12/2026, 12:17 p. m. - DAIeron Maozzei: Esto me dió gracia
+10/12/2026, 12:18 p. m. - Froncisco FEM: Que es eso
+10/12/2026, 12:18 p. m. - DAIeron Maozzei: Adivinar el artículo de Wikipedia
+10/12/2026, 12:18 p. m. - DAIeron Maozzei: Pero en ingles
+10/12/2026, 12:18 p. m. - Froncisco FEM: Ah ciertoo
+10/12/2026, 12:18 p. m. - DAIeron Maozzei: Este es de artículos de cosas de argentina
+10/12/2026, 12:23 p. m. - mel Fisica FEM: recién me doy cuenta que las palabras se parecen en significado no en letras
+10/12/2026, 12:24 p. m. - mel Fisica FEM: pero igual es re difícil 💔
+10/12/2026, 12:24 p. m. - Froncisco FEM: La urgencia de hacer todo en version argentina
+10/12/2026, 12:25 p. m. - DAIeron Maozzei: En realidad puede ser ambas
+10/12/2026, 12:25 p. m. - DAIeron Maozzei: Yo me comi esa curva hoy
+10/12/2026, 12:32 p. m. - mel Fisica FEM: a
+10/12/2026, 1:09 p. m. - DAIeron Maozzei: I solved the daily #CluesBySam, Dec 10th 2026 (Tricky), in 03:36
+🟩🟩🟩🟩
+🟩🟩🟩🟩
+🟩🟩🟩🟩
+🟩🟩🟩🟩
+🟩🟩🟩🟩
+https://cluesbysam.com
+10/12/2026, 1:10 p. m. - mel Fisica FEM: me podes decir que es porfa no puedo más..
+10/12/2026, 1:11 p. m. - DAIeron Maozzei: ahi te mando
+10/12/2026, 1:13 p. m. - mel Fisica FEM: gracias 😀
+10/12/2026, 1:21 p. m. - paula: me podes decir la segunda palabra
+10/12/2026, 1:21 p. m. - paula: me está sacando de quicio estar tan cerca
+10/12/2026, 1:33 p. m. - ‎Cecilia FEM se unió con el enlace del grupo.
+10/12/2026, 1:42 p. m. - Sasha: yo estoy en la mismaaa
+10/12/2026, 1:46 p. m. - mel Fisica FEM: 
+10/12/2026, 1:59 p. m. - mel Fisica FEM: se las dijo ya?
+10/12/2026, 2:03 p. m. - paula: no jsjsj
+10/12/2026, 2:04 p. m. - mel Fisica FEM: Size It Up
+#123
+
+Score: 326/500
+
+🟥🟥⬜⬜⬜ 39
+🟥🟥🟥🟥🟥 100
+🟥🟥🟥🟥🟥 100
+🟥🟥🟥🟥⬜ 75
+🟥⬜⬜⬜⬜ 12
+
+https://magnitudle.com/size-it-up el primero no cuenta porque no sabía que se podía hacer más grande
+10/12/2026, 2:07 p. m. - Sasha: I found #pedantle #1666 in 308 guesses!
+🟩🟩🟩🟩🟩🟩🟩🟩🟩🟧🟧🟧🟧🟧🟧🟧🟥🟥🟥🟥
+https://pedantle.certitudes.org/ 
+
+ft @⁨paula⁩
+10/12/2026, 2:07 p. m. - Sasha: los odio los odio los odio
+10/12/2026, 2:07 p. m. - Sasha: horroroso
+10/12/2026, 2:07 p. m. - paula: I found #pedantle #1666 in 301 guesses!
+🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟧🟧🟧🟧🟧🟧🟥🟥
+https://pedantle.certitudes.org/
+10/12/2026, 2:07 p. m. - paula: fue un laburo colectivo
+10/12/2026, 2:07 p. m. - mel Fisica FEM: JJAJSJASJ
+10/12/2026, 2:08 p. m. - Froncisco FEM: Krillion #148 🦐
+320
+
+🏮🏮🐟⬛🦑🦑⬛
+10/12/2026, 2:08 p. m. - Froncisco FEM: Era todo o nada
+10/12/2026, 2:08 p. m. - Froncisco FEM: Que mal igual estaba re enrachado
+10/12/2026, 2:08 p. m. - Sasha: con el ft creo q nos guarda el score a los dos
+10/12/2026, 2:08 p. m. - Sasha: osea capaz te cague por 7 intentos
+10/12/2026, 2:08 p. m. - Sasha: !resumen
+10/12/2026, 2:09 p. m. - Sasha: bueno otra vez se mimio el bot
+10/12/2026, 2:10 p. m. - Froncisco FEM: Size It Up
+#123
+
+Score: 295/500
+
+🟥🟥🟥🟥🟥 97
+🟥🟥🟥⬜⬜ 55
+🟥🟥🟥⬜⬜ 67
+🟥🟥⬜⬜⬜ 47
+🟥⬜⬜⬜⬜ 29
+
+https://magnitudle.com/size-it-up
+10/12/2026, 2:10 p. m. - DAIeron Maozzei: !detalle
+10/12/2026, 2:10 p. m. - Froncisco FEM: Se dormia el bot
+10/12/2026, 2:11 p. m. - mel Fisica FEM: 🐕‍🦺 Animal #1228 🐼
+I figured it out in 9 guesses!
+🟧🟨🟨🟨🟧🟨🟨🟩🟩
+🔥 1 | Avg. Guesses: 9
+    
+https://metazooa.com
+#metazooa
+10/12/2026, 2:11 p. m. - Sasha: !detalle
+10/12/2026, 2:15 p. m. - DAIeron Maozzei: Size It Up
+#123
+
+Score: 296/500
+
+🟥🟥🟥🟥🟥 100
+🟥🟥🟥🟥⬜ 75
+🟥🟥⬜⬜⬜ 40
+🟥🟥🟥🟥⬜ 72
+⬜⬜⬜⬜⬜ 9
+
+https://magnitudle.com/size-it-up
+10/12/2026, 2:19 p. m. - DAIeron Maozzei: Krillion #148 🦐
+305
+
+🦑🦑🦑⬛🐟🏮🫧
+10/12/2026, 2:19 p. m. - DAIeron Maozzei: geniunamente enojado con el de hoy
+10/12/2026, 2:19 p. m. - DAIeron Maozzei: un crimen que no me hayan tomado uno
+10/12/2026, 2:19 p. m. - DAIeron Maozzei: !resumen
+10/12/2026, 2:22 p. m. - Sasha: creo q se mimio el bot fr
+10/12/2026, 2:26 p. m. - paula: pedantango #46 · lo saqué en 116 intentos
+🟩🟩🟩🟩🟩🟩🟩🟩🟧🟧🟧🟧🟧🟧🟧🟧🟧🟥🟥🟥
+https://pedantango.compil.ar
+10/12/2026, 2:26 p. m. - Froncisco FEM: 🪲 Animal #1228 🦨
+I figured it out in 9 guesses!
+🟧🟨🟨🟨🟨🟨🟩🟩🟩
+🔥 2 | Avg. Guesses: 14
+    
+https://metazooa.com
+#metazooa
+10/12/2026, 2:26 p. m. - Froncisco FEM: Omg mel twinkss
+10/12/2026, 2:28 p. m. - paula: Krillion #148 🦐
+370
+
+🫧🏮🦑🦑🦑🏮🫧
+10/12/2026, 2:28 p. m. - Sasha: !listdle
+10/12/2026, 2:30 p. m. - paula: Size It Up
+#123
+
+Score: 242/500
+
+🟥🟥⬜⬜⬜ 36
+🟥⬜⬜⬜⬜ 19
+🟥🟥🟥🟥🟥 94
+🟥🟥🟥⬜⬜ 63
+🟥🟥⬜⬜⬜ 30
+
+https://magnitudle.com/size-it-up
+10/12/2026, 2:32 p. m. - Sasha: Krillion #148 🦐
+350
+
+🏮🦑🐟⬛🐟🦑🏮
+10/12/2026, 2:34 p. m. - mel Fisica FEM: twinkss
+10/12/2026, 2:38 p. m. - DAIeron Maozzei: 🦉 Animal #1228 🐋
+I figured it out in 8 guesses!
+🟧🟨🟨🟨🟩🟩🟩🟩
+🔥 1 | Avg. Guesses: 8
+    
+https://metazooa.com
+#metazooa
+10/12/2026, 3:08 p. m. - Cecilia FEM: 🪸 Animal #1228 🦡
+I figured it out in 8 guesses!
+🟨🟧🟨🟨🟨🟩🟩🟩
+🔥 1 | Avg. Guesses: 8
+    
+https://metazooa.com
+#metazooa
+10/12/2026, 3:11 p. m. - Froncisco FEM: Bua me odiaban todos
+10/12/2026, 3:14 p. m. - Froncisco FEM: Wordle 2,000 5/6
+
+⬛⬛⬛⬛⬛
+⬛⬛🟨🟨⬛
+⬛⬛🟨⬛🟩
+🟩🟩⬛⬛🟩
+🟩🟩🟩🟩🟩
+10/12/2026, 3:15 p. m. - Froncisco FEM: Hay forma de revisar para un mismo juego?
+10/12/2026, 3:15 p. m. - Froncisco FEM: !detalle Wordle
+10/12/2026, 3:15 p. m. - Froncisco FEM: Algo asi
+10/12/2026, 3:18 p. m. - Sasha: ! detalle
+10/12/2026, 3:18 p. m. - Sasha: !detalle
+10/12/2026, 3:19 p. m. - Sasha: no pero ya lo va a haber
