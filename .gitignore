@@ -1,0 +1,5 @@
+dledles.db
+dledles.db.bak
+*.db
+.env
+.venv/
