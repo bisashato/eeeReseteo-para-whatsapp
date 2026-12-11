@@ -426,7 +426,9 @@ def cmd_ayuda(con):
 
 
 def cmd_listdles(con):
-    return "🎮 Juegos que conozco:\n" + "\n".join(f"• {g['nombre']}" for g in GAMES.values())
+    games= [f"{GAMES[g]['nombre']} ({GAMES[g]['weblink']})" if GAMES[g].get("weblink") else GAMES[g]["nombre"]"
+        for g in GAMES]
+    return "🎮 Juegos que conozco:\n" + "\n".join(games)
 
 
 def cmd_resumen(con, day=None):
@@ -555,7 +557,7 @@ def handle(sender, name, text, mentions=()):
                 if arg.lower() == "ayer":
                     return cmd_resumen(con, yesterday())
                 return cmd_resumen(con)
-            if cmd == "listdles":
+            if cmd == "juegos":
                 return cmd_listdles(con)
             if cmd == "detalle":
                 return cmd_detalle(con, sender, arg)
