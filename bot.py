@@ -54,8 +54,12 @@ GAMES = {
     },
     "4x3": {
         "nombre": "4x3",
-        "regex": r"(?P<puzzle>[A-Za-z]+\s+\d{1,2},\s*\d{4})\s+(?P<score>\d+)\s*points?\b",
+        "regex": (
+            r"(?P<puzzle>[A-Za-z]+\s+\d{1,2},\s*\d{4}|\d{1,2}\s+de\s+[^\W\d_]+\s+de\s+\d{4})"
+            r"\s+(?P<score>\d+)\s*points?\b"
+        ),
         "mayor_es_mejor": True,
+        "fecha": True,
     },
     "Size-it-up": {
         "nombre": "Size it Up",
@@ -186,6 +190,51 @@ def parse_score(raw):
     return None
 
 
+MONTHS = {
+    "january": 1,
+    "enero": 1,
+    "february": 2,
+    "febrero": 2,
+    "march": 3,
+    "marzo": 3,
+    "april": 4,
+    "abril": 4,
+    "may": 5,
+    "mayo": 5,
+    "june": 6,
+    "junio": 6,
+    "july": 7,
+    "julio": 7,
+    "august": 8,
+    "agosto": 8,
+    "september": 9,
+    "septiembre": 9,
+    "setiembre": 9,
+    "october": 10,
+    "octubre": 10,
+    "november": 11,
+    "noviembre": 11,
+    "december": 12,
+    "diciembre": 12,
+}
+
+
+def normalize_date(text):
+    """'December 10, 2026' o '10 de diciembre de 2026' -> '2026-12-10'. None si no se entiende."""
+    t = text.lower().strip()
+    m = re.fullmatch(r"([^\W\d_]+)\s+(\d{1,2}),\s*(\d{4})", t)
+    if m:
+        mes, dia, anio = m.groups()
+    else:
+        m = re.fullmatch(r"(\d{1,2})\s+de\s+([^\W\d_]+)\s+de\s+(\d{4})", t)
+        if not m:
+            return None
+        dia, mes, anio = m.groups()
+    if mes not in MONTHS:
+        return None
+    return f"{int(anio):04d}-{MONTHS[mes]:02d}-{int(dia):02d}"
+
+
 def parse_game(text):
     for key, g in GAMES.items():
         m = re.search(g["regex"], text, re.I | re.S)
@@ -194,6 +243,8 @@ def parse_game(text):
             if score is None:
                 return None  # el juego se reconoció pero el puntaje no se entiende
             puzzle = re.sub(r"[.,]", "", m.group("puzzle"))
+            if g.get("fecha"):
+                puzzle = normalize_date(m.group("puzzle")) or puzzle
             return key, puzzle, score
     return None
 
