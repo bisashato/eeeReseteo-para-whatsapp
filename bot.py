@@ -403,7 +403,7 @@ def cmd_resumen(con, day=None):
 def cmd_detalle(con, sender, arg):
     if len(arg.split()) == 0:
         p = con.execute("SELECT * FROM players WHERE jid=?", (sender,)).fetchone()
-        if not p:
+        if not p and sender:
             p = find_player(con, number_of(sender))
     else:
         p = find_player(con, arg.split()[0])
@@ -577,21 +577,22 @@ try:
     @app.post("/webhook")
     async def webhook(req: Request):
         # temporal
-        sender = (
-            p.get("participant")
-            or p.get("author")
-            or (p.get("_data") or {}).get("author")
-            or (chat if not chat.endswith("@g.us") else None)
-        )
         body = await req.json()
         print("RAW:", body)
         p = body.get("payload") or {}
-        chat = p.get("from", "")
+        chat = (p.get("from", "")
+                or p.get("chatId")
+                or ((p.get("_data") or {}).get("key") or {}).get("remoteJid"))
         if p.get("fromMe"):
             return {"ok": True}
         if GROUP_ID and chat != GROUP_ID:
             return {"ok": True}
-        sender = p.get("participant") or p.get("author") or (p.get("_data") or {}).get("author")
+        sender = (
+            p.get("participant")
+            or p.get("author")
+            or (p.get("_data") or {}).get("author")
+            or chat 
+        )
         name = _pick_name(p)
         mentions = p.get("mentionedIds") or (p.get("_data") or {}).get("mentionedJidList") or []
         print(
