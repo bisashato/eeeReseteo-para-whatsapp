@@ -68,7 +68,7 @@ GAMES = {
     },
     "Poople": {
         "nombre": "Poople",
-        "regex": r"Poople\s+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)/\D+",
+        "regex": r"Poople\s+#(?P<puzzle>[\d.,]+)\s+(?P<score>\d+|X)\s*/\s*\d+",
     },
     "Boludle": {
         "nombre": "Boludle",
@@ -85,6 +85,23 @@ GAMES = {
     },
 }
 
+
+Poople #483 12/6
+⬜⬜⬜⬜
+⬜⬜⬜⬜
+⬜🟫⬜⬜
+⬜🟫⬜⬜
+⬜🟫⬜⬜
+⬜🟫⬜⬜
+⬜🟫🟫⬜
+⬜🟫🟫⬜
+⬜🟫🟫⬜
+⬜🟫🟫⬜
+⬜🟫🟫⬜
+🟫🟫🟫⬜
+🟫🟫🟫🟫
+
+https://poople.io/
 
 def db():
     con = sqlite3.connect(DB_PATH)
