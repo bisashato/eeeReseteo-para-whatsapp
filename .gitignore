@@ -2,5 +2,5 @@ dledles.db
 dledles.db.bak
 *.db
 .venv/
-.waha-sessions/
-.__pycache__
+waha-sessions/
+__pycache__
