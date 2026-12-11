@@ -402,8 +402,9 @@ def cmd_resumen(con, day=None):
 
 def cmd_detalle(con, sender, arg):
     if len(arg.split()) == 0:
-        print(f"buscando el detalle de {sender}")
-        p = find_player(con, number_of(sender))
+        p = con.execute("SELECT * FROM players WHERE jid=?", (sender,)).fetchone()
+        if not p:
+            p = find_player(con, number_of(sender))
     else:
         p = find_player(con, arg.split()[0])
     if not p:
@@ -576,6 +577,12 @@ try:
     @app.post("/webhook")
     async def webhook(req: Request):
         # temporal
+        sender = (
+            p.get("participant")
+            or p.get("author")
+            or (p.get("_data") or {}).get("author")
+            or (chat if not chat.endswith("@g.us") else None)
+        )
         body = await req.json()
         print("RAW:", body)
         p = body.get("payload") or {}
