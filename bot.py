@@ -580,7 +580,7 @@ try:
         print("RAW:", body)
         p = body.get("payload") or {}
         chat = p.get("from", "")
-        if p.get("fromMe") or not chat.endswith("@g.us"):
+        if p.get("fromMe"):
             return {"ok": True}
         if GROUP_ID and chat != GROUP_ID:
             return {"ok": True}
