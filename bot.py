@@ -31,6 +31,8 @@ SUMMARY_TIME = os.getenv("SUMMARY_TIME", "23:58")  # HH:MM, hora de Argentina
 # ---------------------------------------------------------------------------
 # JUEGOS: para agregar uno nuevo, sumá una entrada con un regex con grupos
 # nombrados (?P<puzzle>...) y (?P<score>...).
+# La clave tiene que ir en minúsculas, sin acentos ni símbolos: es lo que se
+# escribe en el comando (!wordle, !sizeitup, !minicriptico...).
 # "mayor_es_mejor": True si gana el puntaje más alto (ej: Perceptle).
 # Sin la clave, gana el puntaje más bajo (intentos).
 # ---------------------------------------------------------------------------
@@ -72,18 +74,18 @@ GAMES = {
         "fecha": True,
         "weblink": "https://www.hankgreen.com/fourbythree/",
     },
-    "Size-it-up": {
+    "sizeitup": {
         "nombre": "Size it Up",
         "regex": r"Size\s+It\s+Up\s+#(?P<puzzle>\d+)\s+Score:\s*(?P<score>\d+)/500",
         "mayor_es_mejor": True,
         "weblink": "https://magnitudle.com/size-it-up",
     },
-    "Poople": {
+    "poople": {
         "nombre": "Poople",
         "regex": r"Poople\s+#(?P<puzzle>[\d.,]+)\s+(?P<score>\d+|X)\s*/\s*\d+",
         "weblink": "poople.io",
     },
-    "Boludle": {
+    "boludle": {
         "nombre": "Boludle",
         "regex": r"Boludle\D+#(?P<puzzle>[\d.,]+)\s+(?P<score>[1-6X])/6",
         "weblink": "https://www.boludle.com/",
@@ -97,35 +99,35 @@ GAMES = {
         "tiempo": True,
         "weblink": "https://cluesbysam.com/",
     },
-    "Metazooa": {
+    "metazooa": {
         "nombre": "Metazooa",
         "regex": r"Animal\D*#(?P<puzzle>[\d.,]+).*?\b(?:was|in)\s+(?P<score>stumped|\d+)\b",
         "weblink": "https://metazooa.com/play/daily",
     },
-    "Huedle": {
+    "huedle": {
         "nombre": "Huedle",
         "regex": r"\bHuedle\s+#(?P<puzzle>[\d.,]+).*?⭐\s*(?P<score>[\d.,]+)\s*/\s*1000",
         "mayor_es_mejor": True,
         "weblink": "https://www.huedle.uk/",
     },
-    "MiniCríptico": {
+    "minicriptico": {
         "nombre": "Mini Críptico",
         "regex": r"Mini\s+Cr[ií]ptico\s+#(?P<puzzle>[\d.,]+).*?⛳\s*(?P<score>\d+)\s+ayudas?",
         "weblink": "https://minicriptico.com",
     },
-    "MapTap": {
+    "maptap": {
         "nombre": "MapTap",
         "regex": r"maptap\.gg\s+(?P<puzzle>[A-Za-z]+\s+\d{1,2}(?:\s*,\s*\d{4})?).*?Final\s+score:\s*(?P<score>[\d.,]+)",
         "mayor_es_mejor": True,
         "weblink": "https://www.maptap.gg",
     },
-    "Chainle": {
+    "chainle": {
         "nombre": "Chainle",
         "regex": r"\bChainle\s+#(?P<puzzle>[\d.,]+).*?Beat\s+(?P<score>[\d.,]+)\s*%",
         "mayor_es_mejor": True,
         "weblink": "https://chainle.io",
     },
-    "Catfishing": {
+    "catfishing": {
         "nombre": "Catfishing",
         "regex": r"catfishing\.net\s*#(?P<puzzle>[\d.,]+)\s*-\s*(?P<score>\d+|X)\s*/\s*\d+",
         "weblink": "https://catfishing.net",
@@ -329,7 +331,7 @@ def handle_result(con, sender, name, text, mentions):
         if len(re.findall(RESULT_EMOJI, text)) >= 4:
             return (
                 "⚠️ Parece un resultado pero no conozco ese juego. "
-                f"Con !listdles ves los que conozco. Pingea a {ADMIN} si queres que agreguemos uno."
+                f"Con !juegos ves los que conozco. Pingea a {ADMIN} si queres que agreguemos uno."
             )
         return None
     game, puzzle, score = parsed
@@ -419,67 +421,111 @@ def streaks(days):
 def cmd_ayuda(con):
     return (
         "Con !ayuda, te sale este mismo mensaje.\n"
-        "Con !juegos te puedo pasar una lista de los jeugos que conozco\n"
-        "Con !resumen, te paso el resumen de todos los jugadores de hoy. COn !resumen ayer paso el resumen del dia anterior. \n"
-        "Con !detalle <nombre>, te paso el detalle de algun jugador. Podes omitir el nombre para preguntar el tuyo.\n"
+        "Con !juegos te puedo pasar una lista de los juegos que conozco.\n"
+        "Con !resumen, te paso el resumen de todos los jugadores de hoy. Con !resumen ayer paso el resumen del día anterior. "
+        "Con !resumen historico, el top 5 histórico de cada juego.\n"
+        "Con !<juego> (ej: !wordle), te paso el resumen de hoy de ese juego. Con !<juego> ayer, el del día anterior. "
+        "Con !<juego> historico, el top 10 histórico de ese juego.\n"
+        "Comandos de juegos: " + ", ".join(f"!{g}" for g in GAMES) + "\n"
+        "Con !detalle <nombre>, te paso el detalle de hoy de algún jugador. Podés omitir el nombre para preguntar el tuyo.\n"
+        "Con !nombre <nombre>, cambiás cómo te llamo.\n"
     )
 
 
-def cmd_listdles(con):
+def cmd_juegos(con):
     games= [f"- {GAMES[g]['nombre']} ({GAMES[g]['weblink']})" if GAMES[g].get("weblink") else GAMES[g]["nombre"]
         for g in GAMES]
     return "🎮 Juegos que conozco:\n" + "\n".join(games)
 
 
-def cmd_resumen(con, day=None):
-    day = day or today()
-    rows = con.execute(
-        "SELECT r.*, p.name FROM results r JOIN players p ON p.id=r.player_id "
-        "WHERE r.day=? ORDER BY r.game, p.name",
-        (day,),
-    ).fetchall()
-    if not rows:
-        return "Todavía no hay resultados hoy 🙈" if day == today() else f"No hay resultados del {day} 🙈"
-    out = [f"📊 Resumen {'de hoy' if day == today() else 'de ayer'} ({day})"]
-    for game in GAMES:
-        g = [r for r in rows if r["game"] == game]
-        if not g:
-            continue
-        lb = lower_is_better(game)
-        # los fallos van al final en los dos sentidos
-        g.sort(key=lambda r: (r["score"] >= FAIL, r["score"] if lb else -r["score"], r["name"]))
-        multi = len({r["player_id"] for r in g}) >= 2
-        medals = medal_map((r["score"] for r in g), lb) if multi else {}
-        out.append(f"\n*{GAMES[game]['nombre']}* #{g[0]['puzzle']}")
-        for r in g:
-            medal = medals.get(r["score"], "▫️")
-            ft = f" (ft {r['ft_with']})" if r["is_ft"] else ""
-            out.append(f"{medal} {r['name']}: {show(r['score'], game)}{ft}")
-    return "\n".join(out)
+def _linea(r, game):
+    ft = f" (ft {r['ft_with']})" if r["is_ft"] else ""
+    return f"{r['name']}: {show(r['score'], game)}{ft}"
 
-def cmd_resumen_historico(con, day=None):
-    day = day or today()
-    rows = con.execute(
-        "SELECT r.*, p.name FROM results r JOIN players p ON p.id=r.player_id "
-        "ORDER BY r.game, p.name"
-    ).fetchall()
-    if not rows:
-        return "Todavía no hay resultados hoy 🙈" if day == today() else f"No hay resultados del {day} 🙈"
-    out = [f"📊 Resumen historico"]
-    for game in GAMES:
-        g = [r for r in rows if r["game"] == game][:5]
+
+def _bloque_juego(g, game):
+    """Resultados de UN juego en UN día, ordenados y con medallas."""
+    lb = lower_is_better(game)
+    # los fallos van al final en los dos sentidos
+    g = sorted(g, key=lambda r: (r["score"] >= FAIL, r["score"] if lb else -r["score"], r["name"]))
+    multi = len({r["player_id"] for r in g}) >= 2
+    medals = medal_map((r["score"] for r in g), lb) if multi else {}
+    out = [f"\n*{GAMES[game]['nombre']}* #{g[0]['puzzle']}"]
+    out += [f"{medals.get(r['score'], '▫️')} {_linea(r, game)}" for r in g]
+    return out
+
+
+TOP_JUEGO = 10    # !<juego> historico
+TOP_GENERAL = 5   # !resumen historico (por cada juego)
+
+
+def _historico(con, game=None, limite=TOP_GENERAL):
+    """Los `limite` mejores puntajes de cada juego (respeta mayor_es_mejor).
+    Los fallos no entran; los empates se desempatan por fecha (el más viejo primero).
+    Cada juego arranca con una línea de título."""
+    sql = "SELECT r.*, p.name FROM results r JOIN players p ON p.id=r.player_id WHERE r.score<?"
+    args = [FAIL]
+    if game:
+        sql += " AND r.game=?"
+        args.append(game)
+    rows = con.execute(sql, args).fetchall()
+
+    out = []
+    for gk in ([game] if game else GAMES):
+        g = [r for r in rows if r["game"] == gk]
         if not g:
             continue
-        lb = lower_is_better(game)
-        # los fallos van al final en los dos sentidos
-        g.sort(key=lambda r: (r["score"] >= FAIL, r["score"] if lb else -r["score"], r["name"]))
-        multi = len({r["player_id"] for r in g}) >= 2
-        medals = medal_map((r["score"] for r in g), lb) if multi else {}
-        out.append(f"\n*{GAMES[game]['nombre']}* #{g[0]['puzzle']}")
-        for r in g:
-            medal = medals.get(r["score"], "▫️")
-            ft = f" (ft {r['ft_with']})" if r["is_ft"] else ""
-            out.append(f"{medal} {r['name']}: {show(r['score'], game)}{ft}")
+        lb = lower_is_better(gk)
+        g.sort(key=lambda r: (r["score"] if lb else -r["score"], r["day"], r["name"]))
+        g = g[:limite]
+        medals = medal_map((r["score"] for r in g), lb)  # los empates comparten medalla
+        out.append(f"\n*{GAMES[gk]['nombre']}*")
+        out += [f"{medals.get(r['score'], '▫️')} {r['day']} #{r['puzzle']} · {_linea(r, gk)}" for r in g]
+    return out
+
+
+def cmd_resumen(con, day=None, game=None, historico=False):
+    """
+    cmd_resumen(con)                                -> resumen de hoy, todos los juegos
+    cmd_resumen(con, yesterday())                   -> resumen de ayer
+    cmd_resumen(con, game="wordle")                 -> hoy de ese juego
+    cmd_resumen(con, game="wordle", historico=True) -> top 10 de ese juego
+    cmd_resumen(con, historico=True)                -> top 5 de cada juego
+    """
+    day = day or today()
+    cuando = "de hoy" if day == today() else "de ayer"
+
+    if historico:
+        limite = TOP_JUEGO if game else TOP_GENERAL
+        out = _historico(con, game, limite)
+        if not out:
+            return "Todavía no hay resultados 🙈"
+        if game:
+            titulo = f"{GAMES[game]['nombre']}: top {limite} histórico"
+            out = out[1:]  # saco el título interno del juego, ya está arriba
+        else:
+            titulo = f"Top {limite} histórico por juego"
+        return "\n".join([f"📊 {titulo}"] + out)
+
+    sql = ("SELECT r.*, p.name FROM results r JOIN players p ON p.id=r.player_id "
+           "WHERE r.day=?")
+    args = [day]
+    if game:
+        sql += " AND r.game=?"
+        args.append(game)
+    rows = con.execute(sql + " ORDER BY r.game, p.name", args).fetchall()
+
+    if not rows and not game:
+        return "Todavía no hay resultados hoy 🙈" if day == today() else f"No hay resultados del {day} 🙈"
+
+    titulo = GAMES[game]["nombre"] if game else "Resumen"
+    out = [f"📊 {titulo} {cuando} ({day})"]
+    if not rows:  # solo pasa con game
+        out.append(f"Todavía no hay resultados {cuando} 🙈")
+    for gk in GAMES:
+        g = [r for r in rows if r["game"] == gk]
+        if g:
+            out += _bloque_juego(g, gk)
     return "\n".join(out)
 
 
@@ -578,20 +624,25 @@ def handle(sender, name, text, mentions=()):
         m = re.match(r"^[!/](\w+)\s*(.*)$", text.strip(), re.S)
         if m:
             cmd, arg = m.group(1).lower(), m.group(2).strip()
+            a = arg.lower()
             if cmd == "resumen":
-                if arg.lower() == "ayer":
+                if a == "ayer":
                     return cmd_resumen(con, yesterday())
-                elif arg.lower() == "historico":
-                    return cmd_resumen_historico(con)
+                if a == "historico":
+                    return cmd_resumen(con, historico=True)
                 return cmd_resumen(con)
             if cmd == "juegos":
-                return cmd_listdles(con)
+                return cmd_juegos(con)
             if cmd == "detalle":
                 return cmd_detalle(con, sender, arg)
             if cmd == "nombre":
                 return cmd_nombre(con, sender, name, arg)
             if cmd == "ayuda":
                 return cmd_ayuda(con)
+            if cmd in GAMES:
+                if a == "historico":
+                    return cmd_resumen(con, game=cmd, historico=True)
+                return cmd_resumen(con, yesterday() if a == "ayer" else None, game=cmd)
             return None
         return handle_result(con, sender, name, text, mentions)
     finally:
