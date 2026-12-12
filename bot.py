@@ -457,6 +457,31 @@ def cmd_resumen(con, day=None):
             out.append(f"{medal} {r['name']}: {show(r['score'], game)}{ft}")
     return "\n".join(out)
 
+def cmd_resumen_historico(con, day=None):
+    day = day or today()
+    rows = con.execute(
+        "SELECT r.*, p.name FROM results r JOIN players p ON p.id=r.player_id "
+        "ORDER BY r.game, p.name"
+    ).fetchall()
+    if not rows:
+        return "Todavía no hay resultados hoy 🙈" if day == today() else f"No hay resultados del {day} 🙈"
+    out = [f"📊 Resumen historico"]
+    for game in GAMES:
+        g = [r for r in rows if r["game"] == game][:5]
+        if not g:
+            continue
+        lb = lower_is_better(game)
+        # los fallos van al final en los dos sentidos
+        g.sort(key=lambda r: (r["score"] >= FAIL, r["score"] if lb else -r["score"], r["name"]))
+        multi = len({r["player_id"] for r in g}) >= 2
+        medals = medal_map((r["score"] for r in g), lb) if multi else {}
+        out.append(f"\n*{GAMES[game]['nombre']}* #{g[0]['puzzle']}")
+        for r in g:
+            medal = medals.get(r["score"], "▫️")
+            ft = f" (ft {r['ft_with']})" if r["is_ft"] else ""
+            out.append(f"{medal} {r['name']}: {show(r['score'], game)}{ft}")
+    return "\n".join(out)
+
 
 def cmd_detalle(con, sender, arg):
     if len(arg.split()) == 0:
@@ -556,6 +581,8 @@ def handle(sender, name, text, mentions=()):
             if cmd == "resumen":
                 if arg.lower() == "ayer":
                     return cmd_resumen(con, yesterday())
+                elif arg.lower() == "historico":
+                    return cmd_resumen_historico(con)
                 return cmd_resumen(con)
             if cmd == "juegos":
                 return cmd_listdles(con)
@@ -640,8 +667,6 @@ try:
         p = body.get("payload") or {}
         chat = p.get("from", "") or p.get("chatId") or ((p.get("_data") or {}).get("key") or {}).get("remoteJid")
         if p.get("fromMe"):
-            return {"ok": True}
-        if GROUP_ID and chat != GROUP_ID:
             return {"ok": True}
         sender = p.get("participant") or p.get("author") or (p.get("_data") or {}).get("author") or chat
         name = _pick_name(p)
