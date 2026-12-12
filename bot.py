@@ -420,15 +420,13 @@ def streaks(days):
 
 def cmd_ayuda(con):
     return (
-        "Con !ayuda, te sale este mismo mensaje.\n"
-        "Con !juegos te puedo pasar una lista de los juegos que conozco.\n"
-        "Con !resumen, te paso el resumen de todos los jugadores de hoy. Con !resumen ayer paso el resumen del día anterior. "
-        "Con !resumen historico, el top 5 histórico de cada juego.\n"
-        "Con !<juego> (ej: !wordle), te paso el resumen de hoy de ese juego. Con !<juego> ayer, el del día anterior. "
-        "Con !<juego> historico, el top 10 histórico de ese juego.\n"
-        "Comandos de juegos: " + ", ".join(f"!{g}" for g in GAMES) + "\n"
-        "Con !detalle <nombre>, te paso el detalle de hoy de algún jugador. Podés omitir el nombre para preguntar el tuyo.\n"
-        "Con !nombre <nombre>, cambiás cómo te llamo.\n"
+        "- *!ayuda* : este mismo mensaje.\n"
+        "- *!juegos* : lista de los juegos que conozco.\n"
+        "- *!resumen* : resumen de resultados de todos los jugadores/juegos de hoy. Con *!resumen ayer*,  resumen del día anterior. *!resumen historico*, el top 5 histórico de cada juego.\n"
+        "- *!<juego>* _(ej: !wordle)_ : resumen de hoy, de todos los jugadores, de ese juego. *!<juego> ayer* , el del día anterior. *!<juego> historico* , el top 10 histórico de ese juego.\n"
+        "- Comandos de juegos: " + ", ".join(f"!{g}" for g in GAMES) + "\n"
+        "- *!detalle <nombre>*: detalle de hoy de algún jugador. Podés omitir el nombre para preguntar el tuyo.\n |Incluye:partias totatles, medallero historico, matches historicos, racha, falta jugar hoy, reusltados d ehoy, records.\n"
+        "- *!nombre <nombre>*, cambiás cómo te llamo.\n"
     )
 
 
