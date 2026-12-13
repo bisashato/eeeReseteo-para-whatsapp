@@ -1,0 +1,99 @@
+# ---------------------------------------------------------------------------
+# JUEGOS: para agregar uno nuevo, sumá una entrada con un regex con grupos
+# nombrados (?P<puzzle>...) y (?P<score>...).
+# "mayor_es_mejor": True si gana el puntaje más alto (ej: Perceptle).
+# "tiempo":True si el resultado se mide por tiempo en resolverlo en vez de un numero entero de intentos/puntos.
+# Sin esas claves, se considera que se toman puntos/intentos y que gana el mas bajo.
+# ---------------------------------------------------------------------------
+GAMES = {
+    "wordle": {
+        "nombre": "Wordle",
+        "regex": r"wordle\D+(?P<puzzle>[\d.,]+)\s+(?P<score>[1-6X])/6",
+        "weblink": "https://www.nytimes.com/games/wordle/index.html",
+    },
+    "pedantle": {
+        "nombre": "Pedantle",
+        "regex": r"pedantle\D+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)\D+",
+        "weblink": "https://pedantle.certitudes.org/",
+    },
+    "krillion": {
+        "nombre": "Krillion",
+        "regex": r"Krillion\s+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)",
+        "mayor_es_mejor": True,
+        "weblink": "https://krillion.io/",
+    },
+    "perceptle": {
+        "nombre": "Perceptle",
+        "regex": r"Perceptle\s+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)\D+",
+        "mayor_es_mejor": True,
+        "weblink": "https://perceptle.com/",
+    },
+    "pedantango": {
+        "nombre": "Pedantango",
+        "regex": r"Pedantango\s+#(?P<puzzle>[\d.,]+)\D+(?P<score>[\d.,]+)\D+",
+        "weblink": "https://pedantango.compil.ar/",
+    },
+    "4x3": {
+        "nombre": "4x3",
+        "regex": (
+            r"(?P<puzzle>[A-Za-z]+\s+\d{1,2},\s*\d{4}|\d{1,2}\s+de\s+[^\W\d_]+\s+de\s+\d{4})"
+            r"\s+(?P<score>\d+)\s*points?\b"
+        ),
+        "mayor_es_mejor": True,
+        "fecha": True,
+        "weblink": "https://www.hankgreen.com/fourbythree/",
+    },
+    "Size-it-up": {
+        "nombre": "Size it Up",
+        "regex": r"Size\s+It\s+Up\s+#(?P<puzzle>\d+)\s+Score:\s*(?P<score>\d+)/500",
+        "mayor_es_mejor": True,
+        "weblink": "https://magnitudle.com/size-it-up",
+    },
+    "Poople": {
+        "nombre": "Poople",
+        "regex": r"Poople\s+#(?P<puzzle>[\d.,]+)\s+(?P<score>\d+|X)\s*/\s*\d+",
+        "weblink": "poople.io",
+    },
+    "Boludle": {
+        "nombre": "Boludle",
+        "regex": r"Boludle\D+#(?P<puzzle>[\d.,]+)\s+(?P<score>[1-6X])/6",
+        "weblink": "https://www.boludle.com/",
+    },
+    "cluesbysam": {
+        "nombre": "Clues by Sam",
+        "regex": (
+            r"#CluesBySam,\s*(?P<puzzle>[A-Za-z]+\s+\d{1,2}\w*\s+\d{4}\s*\([^)]+\))"
+            r".*?\b(?:in\s+)?(?P<score>(?:\d+:)?\d{1,2}:\d{2}|(?:less\s+than\s+)?\d+\s+minutes?)\b"
+        ),
+        "tiempo": True,
+        "weblink": "https://cluesbysam.com/",
+    },
+    "Metazooa": {
+        "nombre": "Metazooa",
+        "regex": r"Animal\D*#(?P<puzzle>[\d.,]+).*?\b(?:was|in)\s+(?P<score>stumped|\d+)\b",
+        "weblink": "https://metazooa.com/play/daily",
+    },
+    "Huedle": {
+        "nombre": "Huedle",
+        "regex": r"\bHuedle\s+#(?P<puzzle>[\d.,]+).*?⭐\s*(?P<score>[\d.,]+)\s*/\s*1000",
+        "mayor_es_mejor": True,
+        "weblink": "https://www.huedle.uk/",
+    },
+    "MiniCríptico": {
+        "nombre": "Mini Críptico",
+        "regex": r"Mini\s+Cr[ií]ptico\s+#(?P<puzzle>[\d.,]+).*?⛳\s*(?P<score>\d+)\s+ayudas?",
+        "weblink": "https://minicriptico.com",
+    },
+    "MapTap": {
+        "nombre": "MapTap",
+        "regex": r"maptap\.gg\s+(?P<puzzle>[A-Za-z]+\s+\d{1,2}(?:\s*,\s*\d{4})?).*?Final\s+score:\s*(?P<score>[\d.,]+)",
+        "mayor_es_mejor": True,
+        "weblink": "https://www.maptap.gg",
+    },
+    "Chainle": {
+        "nombre": "Chainle",
+        "regex": r"\bChainle\s+#(?P<puzzle>[\d.,]+).*?Beat\s+(?P<score>[\d.,]+)\s*%",
+        "mayor_es_mejor": True,
+        "weblink": "https://chainle.io",
+    },
+}

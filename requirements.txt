@@ -3,3 +3,4 @@ uvicorn
 requests
 dotenv
 flake8
+peewee
