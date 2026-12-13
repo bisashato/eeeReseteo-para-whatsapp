@@ -4,3 +4,4 @@ dledles.db.bak
 .venv/
 waha-sessions/
 __pycache__
+.env
