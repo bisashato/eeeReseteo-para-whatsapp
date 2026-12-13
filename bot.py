@@ -168,7 +168,7 @@ def parse_score(raw):
     "1,234" o "1.234" -> 1234 (separador de miles: grupos de 3 dígitos)
     """
     raw = raw.strip(".,").strip()  # un punto o coma de fin de oración
-    if raw.upper() in ("X", "STUMPED"):
+    if re.sub(r"\s+", " ", raw).upper() in ("X", "STUMPED", "OUT OF GUESSES"):
         return FAIL
 
     t = re.fullmatch(r"(?:(\d+):)?(\d{1,2}):(\d{2})", raw)  # chequea que haga fullmatch con formato tiempo
@@ -366,6 +366,7 @@ def unir(nombres):
     if len(nombres) <= 1:
         return "".join(nombres)
     return ", ".join(nombres[:-1]) + " y " + nombres[-1]
+
 
 def lista(items):
     """['a', 'b'] -> '• a\n• b'"""

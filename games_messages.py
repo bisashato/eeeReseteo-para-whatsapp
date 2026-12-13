@@ -138,8 +138,8 @@ def mapTap(puzzle, score):
     return f"www.maptap.gg {puzzle}\n" "85💫 89🎉 94🏅 72🫢 84💫\n" f"Final score: {score}"
 
 
-def chainle(puzzle, score):
-    return f"Chainle #{puzzle} · 3,587 🔗\n" f"Beat {score}% of players\n" "🟩🟨🟩🟥🟩\n" "https://chainle.io"
+def chainle(puzzle, score, beat=85):
+    return f"Chainle #{puzzle} · {score:,} 🔗\nBeat {beat}% of players\n🟩🟨🟩🟥🟩\nhttps://chainle.io"
 
 
 def catfishing(puzzle, score):
@@ -167,6 +167,6 @@ GENERADORES = {
     "huedle": (huedle, (10, 850)),
     "minicriptico": (miniCriptico, (148, 2)),
     "maptap": (mapTap, ("December 12", 424)),
-    "chainle": (chainle, (77, 85)),
+    "chainle": (chainle, (77, 3587)),
     "catfishing": (catfishing, (40, 7)),
 }

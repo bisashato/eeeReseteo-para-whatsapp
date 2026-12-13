@@ -90,9 +90,19 @@ GAMES = {
         "mayor_es_mejor": True,
         "weblink": "https://www.maptap.gg",
     },
+    "4x3": {
+        "nombre": "4x3",
+        "regex": (
+            r"(?P<puzzle>[A-Za-z]+\s+\d{1,2},\s*\d{4}|\d{1,2}\s+de\s+[^\W\d_]+\s+de\s+\d{4})"
+            r"\s+(?P<score>\d+(?=\s*points?\b)|Out\s+of\s+guesses)"
+        ),
+        "mayor_es_mejor": True,
+        "fecha": True,
+        "weblink": "https://www.hankgreen.com/fourbythree/",
+    },
     "chainle": {
         "nombre": "Chainle",
-        "regex": r"\bChainle\s+#(?P<puzzle>[\d.,]+).*?Beat\s+(?P<score>[\d.,]+)\s*%",
+        "regex": r"\bChainle\s+#(?P<puzzle>[\d.,]+)[^\d\n]*?(?P<score>[\d.,]+)\s*🔗",
         "mayor_es_mejor": True,
         "weblink": "https://chainle.io",
     },
