@@ -144,3 +144,29 @@ def chainle(puzzle, score):
 
 def catfishing(puzzle, score):
     return "catfishing.net\n" f"#{puzzle} - {score}/10\n" "🐟🐟🐟🐈🐟\n" "🐟🐟🐟🐟🐟"
+
+
+def metazooa(puzzle, score):
+    return
+
+
+# Un generador por cada juego de bot.GAMES: clave -> (función, argumentos de ejemplo).
+# Al agregar un juego a bot.GAMES hay que sumarlo acá (el test lo exige).
+GENERADORES = {
+    "wordle": (wordle, (1234, 4)),
+    "pedantle": (pedantle, (55, 12)),
+    "pedantango": (pedantango, (5, 7)),
+    "perceptle": (perceptle, (7, 90)),
+    "krillion": (krillion, (10, 5)),
+    "4x3": (cuatrox3, ("December 12, 2026", 91)),
+    "Size-it-up": (sizeItUp, (5, 250)),
+    "Poople": (poople, (5, "3/6")),
+    "Boludle": (boludle, (5, "3/6")),
+    "Metazooa": (metazooa, (1227, 19)),
+    "cluesbysam": (cluesBySam, ("Dec 12th 2026", "04:44")),
+    "huedle": (huedle, (10, 850)),
+    "minicriptico": (miniCriptico, (148, 2)),
+    "maptap": (mapTap, ("December 12", 424)),
+    "chainle": (chainle, (77, 85)),
+    "catfishing": (catfishing, (40, 7)),
+}
