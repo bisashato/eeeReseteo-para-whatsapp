@@ -1,7 +1,7 @@
 # WAHA = API HTTP de WhatsApp (versión Core, gratis). Corre en tu máquina.
 services:
   waha:
-    image: devlikeapro/waha:TAG_QUE_USAS_HOY
+    image: devlikeapro/waha:latest
     restart: unless-stopped
     ports:
       - "127.0.0.1:3000:3000"
