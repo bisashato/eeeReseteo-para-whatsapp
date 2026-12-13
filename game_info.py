@@ -43,18 +43,18 @@ GAMES = {
         "fecha": True,
         "weblink": "https://www.hankgreen.com/fourbythree/",
     },
-    "Size-it-up": {
+    "sizeitup": {
         "nombre": "Size it Up",
         "regex": r"Size\s+It\s+Up\s+#(?P<puzzle>\d+)\s+Score:\s*(?P<score>\d+)/500",
         "mayor_es_mejor": True,
         "weblink": "https://magnitudle.com/size-it-up",
     },
-    "Poople": {
+    "poople": {
         "nombre": "Poople",
         "regex": r"Poople\s+#(?P<puzzle>[\d.,]+)\s+(?P<score>\d+|X)\s*/\s*\d+",
         "weblink": "poople.io",
     },
-    "Boludle": {
+    "boludle": {
         "nombre": "Boludle",
         "regex": r"Boludle\D+#(?P<puzzle>[\d.,]+)\s+(?P<score>[1-6X])/6",
         "weblink": "https://www.boludle.com/",
@@ -68,32 +68,37 @@ GAMES = {
         "tiempo": True,
         "weblink": "https://cluesbysam.com/",
     },
-    "Metazooa": {
+    "metazooa": {
         "nombre": "Metazooa",
         "regex": r"Animal\D*#(?P<puzzle>[\d.,]+).*?\b(?:was|in)\s+(?P<score>stumped|\d+)\b",
         "weblink": "https://metazooa.com/play/daily",
     },
-    "Huedle": {
+    "huedle": {
         "nombre": "Huedle",
         "regex": r"\bHuedle\s+#(?P<puzzle>[\d.,]+).*?⭐\s*(?P<score>[\d.,]+)\s*/\s*1000",
         "mayor_es_mejor": True,
         "weblink": "https://www.huedle.uk/",
     },
-    "MiniCríptico": {
+    "minicriptico": {
         "nombre": "Mini Críptico",
         "regex": r"Mini\s+Cr[ií]ptico\s+#(?P<puzzle>[\d.,]+).*?⛳\s*(?P<score>\d+)\s+ayudas?",
         "weblink": "https://minicriptico.com",
     },
-    "MapTap": {
+    "maptap": {
         "nombre": "MapTap",
         "regex": r"maptap\.gg\s+(?P<puzzle>[A-Za-z]+\s+\d{1,2}(?:\s*,\s*\d{4})?).*?Final\s+score:\s*(?P<score>[\d.,]+)",
         "mayor_es_mejor": True,
         "weblink": "https://www.maptap.gg",
     },
-    "Chainle": {
+    "chainle": {
         "nombre": "Chainle",
         "regex": r"\bChainle\s+#(?P<puzzle>[\d.,]+).*?Beat\s+(?P<score>[\d.,]+)\s*%",
         "mayor_es_mejor": True,
         "weblink": "https://chainle.io",
+    },
+    "catfishing": {
+        "nombre": "Catfishing",
+        "regex": r"catfishing\.net\s*#(?P<puzzle>[\d.,]+)\s*-\s*(?P<score>\d+|X)\s*/\s*\d+",
+        "weblink": "https://catfishing.net",
     },
 }
