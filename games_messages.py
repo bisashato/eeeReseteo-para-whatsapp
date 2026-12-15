@@ -183,6 +183,10 @@ def dailyAkari(puzzle, tiempo, fecha="2026-12-14 (Mon)"):
     return f"Daily Akari 😊 {puzzle}\n{fecha}\n✅ Solved! 🕓 {tiempo}\nhttps://dailyakari.com/"
 
 
+def dialedSound(fecha, score):
+    return f"Sound Daily — {fecha}\n{score}/50 🟩🟧🟩🟩🟩\nhttps://dialed.gg/sound?d=1&s={score}"
+
+
 # Un generador por cada juego de bot.GAMES: clave -> (función, argumentos de ejemplo).
 # Al agregar un juego a bot.GAMES hay que sumarlo acá (el test lo exige).
 GENERADORES = {
@@ -207,4 +211,5 @@ GENERADORES = {
     "dialed": (dialed, ("Dec 14", 39.93)),
     "neograms": (neograms, (601044, "3:47")),
     "dailyakari": (dailyAkari, (708, "0:42")),
+    "dialedsound": (dialedSound, ("Dec 14", 45.25)),
 }

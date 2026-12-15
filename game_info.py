@@ -123,7 +123,7 @@ GAMES = {
         "weblink": "https://www.crayondle.com",
     },
     "dialed": {
-        "nombre": "Dialed",
+        "nombre": "Dialed Color",
         "regex": r"Color\s+Daily\s*[—–-]\s*(?P<puzzle>[A-Za-z]+\s+\d{1,2})\s+(?P<score>\d+(?:[.,]\d+)?)\s*/\s*50",
         "mayor_es_mejor": True,
         "weblink": "https://dialed.gg/color",
@@ -139,5 +139,11 @@ GAMES = {
         "regex": r"Daily\s+Akari\D*(?P<puzzle>\d+).*?Solved!\W*(?P<score>(?:\d+:)?\d{1,2}:\d{2})",
         "tiempo": True,
         "weblink": "https://dailyakari.com/",
+    },
+    "dialedsound": {
+        "nombre": "Dialed Sound",
+        "regex": r"Sound\s+Daily\s*[—–-]\s*(?P<puzzle>[A-Za-z]+\s+\d{1,2})\s+(?P<score>\d+(?:[.,]\d+)?)\s*/\s*50",
+        "mayor_es_mejor": True,
+        "weblink": "https://dialed.gg/sound",
     },
 }
