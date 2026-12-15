@@ -150,6 +150,39 @@ def metazooa(puzzle, score):
     return
 
 
+def colorfle(puzzle, score):
+    return "\n".join(
+        [
+            f"🎨 Colorfle {puzzle} {score}/6",
+            "🟨🟨⬜",
+            "🟩🟨⬜",
+            "My closest guess had a color accuracy of 96.4%!",
+        ]
+    )
+
+
+def crayondle(fecha, score):
+    return f"🖍️ Crayondle {fecha}\nBurnt Orange\n██████░░░░ {score}%\nhttps://www.crayondle.com"
+
+
+def dialed(fecha, score):
+    return f"Color Daily — {fecha}\n{score}/50 🟧🟨🟧🟨🟧\nhttps://dialed.gg/color?d=1&s={score}"
+
+
+def neograms(puzzle, tiempo, idioma="Samurek"):
+    return (
+        "Neograms - Decode a New Language Each Day\n"
+        f"I decoded today's unknown language {idioma}\n"
+        f"🥇 1st · ⏱ {tiempo} · (0 hints) · Answer mode : Guided\n"
+        "Can you beat this?\n"
+        f"https://neograms.app/puzzle.html?id={puzzle}&src=neopuzzles"
+    )
+
+
+def dailyAkari(puzzle, tiempo, fecha="2026-12-14 (Mon)"):
+    return f"Daily Akari 😊 {puzzle}\n{fecha}\n✅ Solved! 🕓 {tiempo}\nhttps://dailyakari.com/"
+
+
 # Un generador por cada juego de bot.GAMES: clave -> (función, argumentos de ejemplo).
 # Al agregar un juego a bot.GAMES hay que sumarlo acá (el test lo exige).
 GENERADORES = {
@@ -169,4 +202,9 @@ GENERADORES = {
     "maptap": (mapTap, ("December 12", 424)),
     "chainle": (chainle, (77, 3587)),
     "catfishing": (catfishing, (40, 7)),
+    "colorfle": (colorfle, (1693, 4)),
+    "crayondle": (crayondle, ("2026-12-14", 57)),
+    "dialed": (dialed, ("Dec 14", 39.93)),
+    "neograms": (neograms, (601044, "3:47")),
+    "dailyakari": (dailyAkari, (708, "0:42")),
 }

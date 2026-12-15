@@ -111,4 +111,33 @@ GAMES = {
         "regex": r"catfishing\.net\s*#(?P<puzzle>[\d.,]+)\s*-\s*(?P<score>\d+|X)\s*/\s*\d+",
         "weblink": "https://catfishing.net",
     },
+    "colorfle": {
+        "nombre": "Colorfle",
+        "regex": r"Colorfle\s+#?(?P<puzzle>[\d.,]+)\s+(?P<score>[1-6X])/6",
+        "weblink": "https://colorfle.com/",
+    },
+    "crayondle": {
+        "nombre": "Crayondle",
+        "regex": r"Crayondle\s+(?P<puzzle>\d{4}-\d{2}-\d{2}).*?(?P<score>\d+(?:[.,]\d+)?)\s*%",
+        "mayor_es_mejor": True,
+        "weblink": "https://www.crayondle.com",
+    },
+    "dialed": {
+        "nombre": "Dialed",
+        "regex": r"Color\s+Daily\s*[—–-]\s*(?P<puzzle>[A-Za-z]+\s+\d{1,2})\s+(?P<score>\d+(?:[.,]\d+)?)\s*/\s*50",
+        "mayor_es_mejor": True,
+        "weblink": "https://dialed.gg/color",
+    },
+    "neograms": {
+        "nombre": "Neograms",
+        "regex": r"Neograms.*?⏱\W*(?P<score>(?:\d+:)?\d{1,2}:\d{2}).*?\bid=(?P<puzzle>\d+)",
+        "tiempo": True,
+        "weblink": "https://neograms.app/",
+    },
+    "dailyakari": {
+        "nombre": "Daily Akari",
+        "regex": r"Daily\s+Akari\D*(?P<puzzle>\d+).*?Solved!\W*(?P<score>(?:\d+:)?\d{1,2}:\d{2})",
+        "tiempo": True,
+        "weblink": "https://dailyakari.com/",
+    },
 }
