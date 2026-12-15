@@ -241,6 +241,22 @@ def medal_map(scores, higher_better=False):
     return medallero
 
 
+def best_score(game, player=None):
+    """Mejor puntaje válido (sin fallos) guardado de un juego, global o de un jugador. None si no hay."""
+    agg = fn.MAX(Result.score) if higher_is_better(game) else fn.MIN(Result.score)
+    q = Result.select(agg).where((Result.game == game) & (Result.score < FAIL))
+    if player is not None:
+        q = q.where(Result.player == player)
+    return q.scalar()
+
+
+def is_better(new, old, game):
+    """¿new supera a old? Sin marca anterior no hay récord que romper; un empate tampoco cuenta."""
+    if old is None:
+        return False
+    return new > old if higher_is_better(game) else new < old
+
+
 def handle_result(sender, name, text, mentions):
     parsed = parse_game(text)
 
@@ -288,8 +304,11 @@ def handle_result(sender, name, text, mentions):
     is_ft = 1 if partners else 0
     group = [me] + list(partners.values())
 
+    prev_global = best_score(game)  # antes de insertar nada
+    prev_personal = {}
     inserted = []
     for p in group:
+        prev_personal[p.id] = best_score(game, p)
         others = ", ".join(x.name for x in group if x.id != p.id)
         _, creado = Result.get_or_create(
             player=p,
@@ -301,9 +320,8 @@ def handle_result(sender, name, text, mentions):
             inserted.append(p)
 
     gname = GAMES[game]["nombre"]
-    if not inserted:  # si no tuvo que crear ningun resultado, avisa que ya tenia uno y no lo piso
+    if not inserted:
         return f"⚠️ Ya tenía cargado tu {gname} #{puzzle}, no lo pisé."
-
     msgs = []
     skipped = [p.name for p in group if p not in inserted]
     if skipped:
@@ -311,6 +329,20 @@ def handle_result(sender, name, text, mentions):
     if unknown:
         msgs.append(f"⚠️ No conozco a: {', '.join(unknown)} " "(tiene que haber mandado algún resultado antes).")
 
+    # récords: global (de todos los jugadores) o personal (solo si no fue global)
+    if score < FAIL:
+        if is_better(score, prev_global, game):
+            msgs.append(
+                f"🏆 ¡Nuevo record global en {gname}!\n De {unir([p.name for p in inserted])} "
+                f"con {show(score, game)} (antes: {show(prev_global, game)})."
+            )
+        else:
+            for p in inserted:
+                if is_better(score, prev_personal[p.id], game):
+                    msgs.append(
+                        f"⭐ ¡Nuevo record personal de {p.name} en {gname}: {show(score, game)}! "
+                        f"(antes: {show(prev_personal[p.id], game)})"
+                    )
     # match: >=2 personas, mismo puntaje, sin ft, y no es un fallo
     if not is_ft and score < FAIL:
         same = list(
