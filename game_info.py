@@ -113,7 +113,7 @@ GAMES = {
     },
     "colorfle": {
         "nombre": "Colorfle",
-        "regex": r"Colorfle\s+#?(?P<puzzle>[\d.,]+)\s+(?P<score>[1-6X])/6",
+        "regex": r"Colorfle\s+#?(?P<puzzle>[\d.,]+)\s+(?:\([^)]*\)\s*)?(?P<score>[1-6X])/6",
         "weblink": "https://colorfle.com/",
     },
     "crayondle": {
