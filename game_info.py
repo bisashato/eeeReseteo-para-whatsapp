@@ -146,4 +146,9 @@ GAMES = {
         "mayor_es_mejor": True,
         "weblink": "https://dialed.gg/sound",
     },
+    "wordle_es": {
+        "nombre": "Wordle Español",
+        "regex": r"wordle(?:\s+espa[ñn]ol)?\D+(?P<puzzle>[\d.,]+)\s+[—–-]\s*(?P<score>[1-6X])/6",
+        "weblink": "",  # poné acá el link del sitio que usan
+    },
 }
